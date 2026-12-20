@@ -797,9 +797,8 @@ function renderSidebarContacts() {
       </a>
       <a href="https://dprofile.ru/makrustle" target="_blank" class="contact-card">
         <span class="contact-icon">
-          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="8.5"/>
-            <circle cx="12" cy="12" r="3"/>
+          <svg viewBox="0 0 14 14" width="15" height="15" fill="none">
+            <path d="M9.91441 1.20757L12.7928 4.08559C14.4024 5.69522 14.4024 8.30478 12.7928 9.91441L9.91441 12.7928C8.30478 14.4024 5.69522 14.4024 4.08559 12.7928L1.20722 9.91441C-0.402407 8.30478 -0.402407 5.69522 1.20722 4.08559L4.08559 1.20722C5.69522 -0.402407 8.30478 -0.402407 9.91441 1.20722V1.20757ZM1.92506 8.67718V5.32212C1.92506 3.44614 3.44614 1.92506 5.32247 1.92506H8.67753C10.5539 1.92506 12.0749 3.44614 12.0749 5.32247V8.67753C12.0749 10.5539 10.5539 12.0749 8.67753 12.0749H5.32247C3.44614 12.0749 1.92506 10.5535 1.92506 8.67718Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>
           </svg>
         </span>
         <span class="contact-info">

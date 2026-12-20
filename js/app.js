@@ -248,8 +248,9 @@ function renderMacosAppIcon(item) {
   const bg = icon.gradient || 'linear-gradient(160deg, #2D2D34 0%, #16161A 100%)';
   let inner = '';
   if (icon.image) {
-    const pad = icon.imagePadding || '10px';
-    inner = `<img src="${escapeHtml(icon.image)}" alt="${escapeHtml(t(item.title))}" style="padding:${pad};">`;
+    const pad = icon.imagePadding ?? '10px';
+    const fit = icon.fit || 'contain';
+    inner = `<img src="${escapeHtml(icon.image)}" alt="${escapeHtml(t(item.title))}" style="padding:${pad};object-fit:${fit};">`;
   } else if (icon.svg) {
     inner = icon.svg;
   } else {

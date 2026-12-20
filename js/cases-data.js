@@ -64,50 +64,6 @@ window.CASES_ITEMS = [
     group: { ru: 'Папки', en: 'Folders' },
     items: [
       {
-        id: 'logo-vector',
-        type: 'image',
-        name: 'makrustle-logo-vector.svg',
-        src: 'логотипичное/makrustle-logo-vector.svg',
-        meta: 'SVG · Vector',
-        caption: {
-          ru: 'Векторный логотип MakRustle',
-          en: 'MakRustle vector logo'
-        }
-      },
-      {
-        id: 'logo-699-39',
-        type: 'image',
-        name: 'makrustle-logo-699-39.png',
-        src: 'логотипичное/makrustle-logo-699-39.png',
-        meta: 'PNG · 63 KB',
-        caption: {
-          ru: 'Логотип MakRustle (экспорт Figma)',
-          en: 'MakRustle logo (Figma export)'
-        }
-      },
-      {
-        id: 'logo-raw-1',
-        type: 'image',
-        name: 'makrustle-logo-raw-1.png',
-        src: 'логотипичное/makrustle-logo-raw-1.png',
-        meta: 'PNG · 52 KB',
-        caption: {
-          ru: 'Вариант логотипа 1',
-          en: 'Logo variant 1'
-        }
-      },
-      {
-        id: 'logo-raw-2',
-        type: 'image',
-        name: 'makrustle-logo-raw-2.png',
-        src: 'логотипичное/makrustle-logo-raw-2.png',
-        meta: 'PNG · 25 KB',
-        caption: {
-          ru: 'Вариант логотипа 2',
-          en: 'Logo variant 2'
-        }
-      },
-      {
         id: 'logo-igolki-led',
         type: 'image',
         name: 'igolki-logo-led.png',

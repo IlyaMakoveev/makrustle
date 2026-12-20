@@ -966,15 +966,18 @@ function closeAboutModal() {
 function openSysInfoModal() {
   closeAllMenus();
   const isRu = currentLang === 'ru';
-  const kChip = document.getElementById('si-k-chip');
-  const kMem = document.getElementById('si-k-mem');
-  const kDisk = document.getElementById('si-k-disk');
-  const kSn = document.getElementById('si-k-sn');
+  const items = getRootItems();
+  const casesCount = items.filter(i => i.type === 'case').length;
+  const foldersCount = items.filter(i => i.type === 'folder').length;
+  const kCases = document.getElementById('si-k-cases');
+  const vCases = document.getElementById('si-v-cases');
+  const kFolders = document.getElementById('si-k-folders');
+  const vFolders = document.getElementById('si-v-folders');
   const btn = document.getElementById('si-btn-more');
-  if (kChip) kChip.textContent = isRu ? 'Чип' : 'Chip';
-  if (kMem) kMem.textContent = isRu ? 'Память' : 'Memory';
-  if (kDisk) kDisk.textContent = isRu ? 'Загрузочный диск' : 'Startup disk';
-  if (kSn) kSn.textContent = isRu ? 'Серийный номер' : 'Serial number';
+  if (kCases) kCases.textContent = isRu ? 'Кейсы' : 'Cases';
+  if (vCases) vCases.textContent = String(casesCount);
+  if (kFolders) kFolders.textContent = isRu ? 'Папки' : 'Folders';
+  if (vFolders) vFolders.textContent = String(foldersCount);
   if (btn) btn.textContent = isRu ? 'Закрыть' : 'Close';
   document.getElementById('sysinfo-modal').classList.add('open');
 }

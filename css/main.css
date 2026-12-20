@@ -922,37 +922,50 @@ html, body {
 
 /* System Info Modal ("About This Mac") */
 .sysinfo-modal {
-  width: 286px;
+  width: 280px;
   background: rgba(38, 38, 41, 0.96);
   backdrop-filter: blur(24px);
   -webkit-backdrop-filter: blur(24px);
   border: 1px solid #44444A;
   border-radius: 14px;
-  padding: 14px 20px 18px 20px;
+  padding: 0 20px 18px 20px;
   box-shadow: 0 24px 64px rgba(0, 0, 0, 0.78);
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
   position: relative;
+  overflow: hidden;
   animation: modalPop 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.sysinfo-lights {
-  align-self: flex-start;
+.sysinfo-titlebar {
+  width: calc(100% + 40px);
+  height: 30px;
+  position: relative;
   display: flex;
   align-items: center;
-  gap: 6px;
   margin-bottom: 10px;
 }
 
-.sysinfo-dot-muted {
-  background: #55555B;
-  cursor: default;
+.sysinfo-logo {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  background: #1B1B1E;
+  border: 1px solid #3A3A40;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
 }
 
-.sysinfo-laptop {
-  margin: 4px 0 8px 0;
+.sysinfo-logo img {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  display: block;
 }
 
 .sysinfo-title {

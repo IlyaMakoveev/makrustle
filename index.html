@@ -9,7 +9,7 @@
   <meta name="color-scheme" content="dark">
 
   <link rel="icon" href="assets/figma/btn-logo.svg">
-  <link rel="stylesheet" href="css/main.css?v=20261221c">
+  <link rel="stylesheet" href="css/main.css?v=20261221d">
 </head>
 <body>
 
@@ -230,31 +230,24 @@
   <!-- System Info Modal ("About This Mac") -->
   <div class="modal-overlay" id="sysinfo-modal" onclick="closeSysInfoModal()">
     <div class="sysinfo-modal" onclick="event.stopPropagation()">
-      <div class="sysinfo-lights">
-        <button class="traffic-btn btn-close" onclick="closeSysInfoModal()" title="Close"><span>×</span></button>
-        <span class="traffic-btn sysinfo-dot-muted"></span>
-        <span class="traffic-btn sysinfo-dot-muted"></span>
+      <div class="sysinfo-titlebar">
+        <div class="traffic-lights">
+          <button class="traffic-btn btn-close" onclick="closeSysInfoModal()" title="Close"><span>×</span></button>
+          <button class="traffic-btn btn-minimize" onclick="closeSysInfoModal()" title="Minimize"><span>–</span></button>
+          <button class="traffic-btn btn-zoom" onclick="closeSysInfoModal()" title="Zoom"><span>+</span></button>
+        </div>
       </div>
-      <div class="sysinfo-laptop">
-        <svg viewBox="0 0 180 112" width="144" height="90" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <rect x="24" y="8" width="132" height="84" rx="7" fill="#0B0B0D" stroke="#48484E" stroke-width="2"/>
-          <rect x="30" y="14" width="120" height="72" rx="3" fill="linear-gradient(#5A9CE6, #3C78C4)"/>
-          <rect x="30" y="14" width="120" height="72" rx="3" fill="#5A9CE6"/>
-          <rect x="82" y="14" width="16" height="4" rx="1.5" fill="#0B0B0D"/>
-          <path d="M8 94H172L166 101C165 102 163.5 103 161 103H19C16.5 103 15 102 14 101L8 94Z" fill="#C7C7CD"/>
-          <rect x="74" y="94" width="32" height="3" rx="1.5" fill="#9A9AA2"/>
-        </svg>
+      <div class="sysinfo-logo">
+        <img src="assets/figma/btn-logo.svg" alt="MakRustle">
       </div>
-      <div class="sysinfo-title">MakBook Air</div>
-      <div class="sysinfo-sub" id="sysinfo-sub">13-inch, M5</div>
+      <div class="sysinfo-title">MakRustle</div>
+      <div class="sysinfo-sub" id="sysinfo-sub">Portfolio OS · 2026</div>
       <div class="sysinfo-specs">
-        <div class="sysinfo-row"><span class="sysinfo-k" id="si-k-chip">Chip</span><span class="sysinfo-v">Apple M5</span></div>
-        <div class="sysinfo-row"><span class="sysinfo-k" id="si-k-mem">Memory</span><span class="sysinfo-v">16 GB</span></div>
-        <div class="sysinfo-row"><span class="sysinfo-k" id="si-k-disk">Startup disk</span><span class="sysinfo-v">Portfolio HD</span></div>
-        <div class="sysinfo-row"><span class="sysinfo-k" id="si-k-sn">Serial number</span><span class="sysinfo-v">MR885PENZA</span></div>
+        <div class="sysinfo-row"><span class="sysinfo-k" id="si-k-cases">Кейсы</span><span class="sysinfo-v" id="si-v-cases">2</span></div>
+        <div class="sysinfo-row"><span class="sysinfo-k" id="si-k-folders">Папки</span><span class="sysinfo-v" id="si-v-folders">1</span></div>
         <div class="sysinfo-row"><span class="sysinfo-k">makOS</span><span class="sysinfo-v">Finder 26.2.1</span></div>
       </div>
-      <button class="btn-modal-close" onclick="closeSysInfoModal()" id="si-btn-more">Подробнее…</button>
+      <button class="btn-modal-close" onclick="closeSysInfoModal()" id="si-btn-more">Закрыть</button>
       <div class="sysinfo-footer">
         ™ and © 2024–2026 Makoveev Ilya.<br>All Rights Reserved.
       </div>
@@ -268,6 +261,6 @@
   <div id="toast-msg"></div>
 
   <script src="js/cases-data.js?v=20261220g"></script>
-  <script src="js/app.js?v=20261221g"></script>
+  <script src="js/app.js?v=20261221h"></script>
 </body>
 </html>

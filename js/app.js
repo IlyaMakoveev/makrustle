@@ -755,7 +755,7 @@ function renderSidebarContacts() {
   if (!el) return;
   const isRu = currentLang === 'ru';
   el.innerHTML = `
-    <div class="about-contacts-title">${isRu ? 'КОНТАКТЫ' : 'CONTACTS'}</div>
+    <div class="about-contacts-title">${isRu ? 'ДОП. ССЫЛКИ' : 'MORE LINKS'}</div>
     <div class="about-contacts-list">
       <a href="https://t.me/makfolio" target="_blank" class="contact-card">
         <span class="contact-icon">

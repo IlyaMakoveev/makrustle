@@ -758,8 +758,10 @@ function renderSidebarContacts() {
     <div class="about-contacts-title">${isRu ? 'КОНТАКТЫ' : 'CONTACTS'}</div>
     <div class="about-contacts-list">
       <a href="https://t.me/makrustle" target="_blank" class="contact-card">
-        <span class="contact-icon contact-icon--tg">
-          <img src="assets/figma/tg.svg" alt="Telegram">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21.5 3.5L2.5 10.8l6.8 2.4 2.5 6.8 3.6-4.2 4.8 3.5 1.3-15.8z"/>
+          </svg>
         </span>
         <span class="contact-info">
           <span class="contact-label">Telegram</span>
@@ -768,9 +770,9 @@ function renderSidebarContacts() {
         <span class="contact-arrow">↗</span>
       </a>
       <a href="https://t.me/makfolio" target="_blank" class="contact-card">
-        <span class="contact-icon contact-icon--channel">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
           </svg>
         </span>
         <span class="contact-info">
@@ -779,9 +781,26 @@ function renderSidebarContacts() {
         </span>
         <span class="contact-arrow">↗</span>
       </a>
+      <a href="https://instagram.com/makrustle" target="_blank" class="contact-card">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2.5" y="2.5" width="19" height="19" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/>
+          </svg>
+        </span>
+        <span class="contact-info">
+          <span class="contact-label">Instagram</span>
+          <span class="contact-value">@makrustle</span>
+        </span>
+        <span class="contact-arrow">↗</span>
+      </a>
       <a href="https://dprofile.ru/makrustle" target="_blank" class="contact-card">
-        <span class="contact-icon contact-icon--dprofile">
-          <img src="assets/figma/dprofile.svg" alt="Dprofile">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="8.5"/>
+            <circle cx="12" cy="12" r="3"/>
+          </svg>
         </span>
         <span class="contact-info">
           <span class="contact-label">Dprofile</span>
@@ -790,9 +809,9 @@ function renderSidebarContacts() {
         <span class="contact-arrow">↗</span>
       </a>
       <a href="https://vk.com/ilya_makoveev" target="_blank" class="contact-card">
-        <span class="contact-icon contact-icon--vk">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
-            <path d="M12.785 16.241s.288-.032.436-.194c.136-.148.132-.427.132-.427s-.02-1.304.587-1.496c.598-.188 1.366 1.259 2.18 1.815.616.42 1.084.328 1.084.328l2.178-.03s1.14-.07.599-.964c-.044-.073-.314-.661-1.618-1.869-1.366-1.265-1.183-1.06.462-3.248.999-1.33 1.399-2.142 1.274-2.49-.119-.332-.855-.244-.855-.244l-2.45.015s-.182-.025-.317.056c-.131.079-.216.263-.216.263s-.387 1.03-.903 1.907c-1.088 1.85-1.524 1.948-1.703 1.834-.414-.267-.31-1.075-.31-1.648 0-1.793.272-2.54-.529-2.733-.266-.064-.462-.107-1.142-.114-.872-.009-1.61.003-2.029.208-.278.136-.492.44-.362.457.161.022.527.099.721.363.25.341.241 1.107.241 1.107s.144 2.11-.335 2.371c-.329.18-.779-.187-1.747-1.865-.496-.859-.87-1.81-.87-1.81s-.072-.176-.201-.27c-.156-.115-.374-.151-.374-.151l-2.328.015s-.35.01-.478.162c-.114.135-.009.414-.009.414s1.822 4.258 3.885 6.404c1.892 1.966 4.041 1.836 4.041 1.836h.974z"/>
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3.5 7.5c.3 5.2 3.2 9 8.2 9h.5v-3.2c1.8.2 3.2 1.5 3.8 3.2H20c-.8-2.6-2.7-4-3.9-4.5 1.2-.7 2.8-2.3 3.2-4.5h-3.4c-.6 2-2.2 3.8-3.7 4v-4H8.8v6.8c-1.7-.4-3.7-2.4-3.8-6.8H3.5z"/>
           </svg>
         </span>
         <span class="contact-info">
@@ -802,10 +821,10 @@ function renderSidebarContacts() {
         <span class="contact-arrow">↗</span>
       </a>
       <a href="mailto:hello@makrustle.ru" class="contact-card">
-        <span class="contact-icon contact-icon--mail">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="4" width="20" height="16" rx="3"></rect>
-            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/>
+            <path d="m21.5 7.5-9.5 6-9.5-6"/>
           </svg>
         </span>
         <span class="contact-info">

@@ -922,7 +922,7 @@ html, body {
 
 /* System Info Modal ("About This Mac") */
 .sysinfo-modal {
-  width: 280px;
+  width: 244px;
   background: rgba(38, 38, 41, 0.96);
   backdrop-filter: blur(24px);
   -webkit-backdrop-filter: blur(24px);
@@ -949,21 +949,15 @@ html, body {
 }
 
 .sysinfo-logo {
-  width: 64px;
-  height: 64px;
-  border-radius: 16px;
-  background: #1B1B1E;
-  border: 1px solid #3A3A40;
   display: flex;
   align-items: center;
   justify-content: center;
   margin-bottom: 12px;
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
 }
 
 .sysinfo-logo img {
-  width: 34px;
-  height: 34px;
+  width: 64px;
+  height: 64px;
   object-fit: contain;
   display: block;
 }

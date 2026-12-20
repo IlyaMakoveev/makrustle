@@ -873,6 +873,11 @@ function setLanguage(lang) {
   document.getElementById('btn-lang-ru').classList.toggle('active', lang === 'ru');
   document.getElementById('btn-lang-en').classList.toggle('active', lang === 'en');
 
+  const vLangRu = document.getElementById('vlang-ru');
+  const vLangEn = document.getElementById('vlang-en');
+  if (vLangRu) vLangRu.textContent = (lang === 'ru' ? '✓ ' : '') + 'Русский';
+  if (vLangEn) vLangEn.textContent = (lang === 'en' ? '✓ ' : '') + 'English';
+
   // Text content
   document.getElementById('profile-name').textContent = data.name;
   document.getElementById('profile-role').textContent = data.role;

@@ -1263,7 +1263,7 @@ html, body {
 }
 
 .f-nav-pill {
-  height: 28px;
+  height: 30px;
   display: inline-flex;
   align-items: center;
   background: #28282B;
@@ -1274,7 +1274,7 @@ html, body {
 }
 
 .f-nav-btn {
-  width: 28px;
+  width: 31px;
   height: 100%;
   background: transparent;
   border: none;
@@ -1320,7 +1320,7 @@ html, body {
 
 /* Segmented View & Filter Capsules */
 .f-capsule {
-  height: 28px;
+  height: 30px;
   display: inline-flex;
   align-items: center;
   background: #28282B;
@@ -1331,9 +1331,9 @@ html, body {
 }
 
 .f-cap-btn {
-  height: 22px;
-  min-width: 26px;
-  padding: 0 7px;
+  height: 24px;
+  min-width: 30px;
+  padding: 0 8px;
   border: none;
   border-radius: 999px;
   background: transparent;

@@ -693,8 +693,12 @@ function renderCasesFinder(container) {
     <div class="f-toolbar">
       <div class="f-toolbar-left">
         <div class="f-nav-pill">
-          <button class="f-nav-btn" onclick="finderBack()" ${canBack ? '' : 'disabled'} aria-label="Back">‹</button>
-          <button class="f-nav-btn" onclick="finderForward()" ${canForward ? '' : 'disabled'} aria-label="Forward">›</button>
+          <button class="f-nav-btn" onclick="finderBack()" ${canBack ? '' : 'disabled'} aria-label="Back">
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.5L5.5 8 10 12.5"/></svg>
+          </button>
+          <button class="f-nav-btn" onclick="finderForward()" ${canForward ? '' : 'disabled'} aria-label="Forward">
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5L10.5 8 6 12.5"/></svg>
+          </button>
         </div>
         <div class="f-folder-title">${escapeHtml(titleText)}</div>
       </div>
@@ -703,12 +707,18 @@ function renderCasesFinder(container) {
         ${route.view === 'case' ? (() => {
           const found = findNodeWithParents(route.caseId);
           const url = found && found.item.externalUrl;
-          return url ? `<a class="f-cap-btn" href="${escapeHtml(url)}" target="_blank" style="text-decoration:none;border:1px solid #38383C;background:#28282B;height:28px;padding:0 11px;">${escapeHtml(currentLang === 'ru' ? 'В новой вкладке ↗' : 'Open in tab ↗')}</a>` : '';
+          return url ? `<a class="f-cap-btn" href="${escapeHtml(url)}" target="_blank" style="text-decoration:none;border:1px solid #38383C;background:#28282B;height:30px;padding:0 12px;">${escapeHtml(currentLang === 'ru' ? 'В новой вкладке ↗' : 'Open in tab ↗')}</a>` : '';
         })() : `
           <div class="f-capsule" role="group" aria-label="View mode">
-            <button class="f-cap-btn ${finderState.viewMode === 'icons' ? 'active' : ''}" onclick="setViewMode('icons')" title="${escapeHtml(data.viewIcons)}">⊞</button>
-            <button class="f-cap-btn ${finderState.viewMode === 'list' ? 'active' : ''}" onclick="setViewMode('list')" title="${escapeHtml(data.viewList)}">☰</button>
-            <button class="f-cap-btn ${finderState.viewMode === 'columns' ? 'active' : ''}" onclick="setViewMode('columns')" title="${escapeHtml(data.viewCols)}">▥</button>
+            <button class="f-cap-btn ${finderState.viewMode === 'icons' ? 'active' : ''}" onclick="setViewMode('icons')" title="${escapeHtml(data.viewIcons)}">
+              <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2.2" y="2.2" width="4.6" height="4.6" rx="1"/><rect x="9.2" y="2.2" width="4.6" height="4.6" rx="1"/><rect x="2.2" y="9.2" width="4.6" height="4.6" rx="1"/><rect x="9.2" y="9.2" width="4.6" height="4.6" rx="1"/></svg>
+            </button>
+            <button class="f-cap-btn ${finderState.viewMode === 'list' ? 'active' : ''}" onclick="setViewMode('list')" title="${escapeHtml(data.viewList)}">
+              <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2.5 4h11M2.5 8h11M2.5 12h11"/></svg>
+            </button>
+            <button class="f-cap-btn ${finderState.viewMode === 'columns' ? 'active' : ''}" onclick="setViewMode('columns')" title="${escapeHtml(data.viewCols)}">
+              <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2" y="2.5" width="12" height="11" rx="1.5"/><path d="M6 2.5v11M10 2.5v11"/></svg>
+            </button>
           </div>
           <div class="f-search-wrap">
             <svg class="f-search-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6">

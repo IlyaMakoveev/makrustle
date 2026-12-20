@@ -761,40 +761,7 @@ function renderContent() {
   }
 
   if (currentTab === 'about') {
-    container.innerHTML = `
-      <div class="content-project-banner">
-        <span class="banner-tag">${data.caseBadge}</span>
-        <h1 class="banner-title">${data.caseTitle}</h1>
-        <div class="banner-sub">${data.caseSub}</div>
-      </div>
-
-      <div class="content-title">${data.caseTitle}</div>
-      <div class="content-subtitle">${data.caseTagline}</div>
-
-      <div class="content-meta-table">
-        <div class="meta-row">
-          <span class="meta-label">${data.roleLabel}</span>
-          <span class="meta-val">${data.roleVal}</span>
-        </div>
-        <div class="meta-row">
-          <span class="meta-label">${data.yearLabel}</span>
-          <span class="meta-val">${data.yearVal}</span>
-        </div>
-      </div>
-
-      <div class="content-bio-box">
-        ${data.caseDesc}
-      </div>
-
-      <div class="content-tasks-section">
-        <div class="tasks-title">${data.tasksLabel}</div>
-        ${data.tasks.map(t => `<div class="task-item">• ${t}</div>`).join('')}
-      </div>
-
-      <a href="https://dprofile.ru/makrustle" target="_blank" class="btn-action-blue">
-        ${data.openCaseBtn}
-      </a>
-    `;
+    container.innerHTML = '';
   } else {
     // Contacts view
     container.innerHTML = `

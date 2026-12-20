@@ -1031,9 +1031,8 @@ html, body {
     flex-shrink: 0;
   }
 
-  /* Hide bulky bio card when browsing Cases or Contacts on mobile */
-  .finder-body[data-tab="cases"] .profile-card,
-  .finder-body[data-tab="contacts"] .profile-card {
+  /* Hide sidebar on mobile when an interactive case is open */
+  .finder-body[data-case-open="true"] .finder-sidebar {
     display: none;
   }
 

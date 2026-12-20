@@ -657,6 +657,14 @@ function renderFinderStageOnly() {
 function renderCasesFinder(container) {
   const data = PORTFOLIO_DATA[currentLang];
   const route = getCurrentRoute();
+  const finderBody = document.getElementById('finder-body');
+  if (finderBody) {
+    if (route.view === 'case') {
+      finderBody.setAttribute('data-case-open', 'true');
+    } else {
+      finderBody.removeAttribute('data-case-open');
+    }
+  }
 
   // Compute title & breadcrumbs
   let titleText = data.finderRootTitle;

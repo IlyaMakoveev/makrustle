@@ -117,6 +117,50 @@ window.CASES_ITEMS = [
           ru: 'Логотип igolki LED',
           en: 'igolki LED logo'
         }
+      },
+      {
+        id: 'logo-gingerbread',
+        type: 'image',
+        name: 'makrustle-logo-gingerbread.png',
+        src: 'логотипичное/makrustle-logo-gingerbread.png',
+        meta: 'PNG · 3D',
+        caption: {
+          ru: 'Новогодний логотип — пряник',
+          en: 'Holiday logo — gingerbread'
+        }
+      },
+      {
+        id: 'logo-wreath',
+        type: 'image',
+        name: 'makrustle-logo-wreath.png',
+        src: 'логотипичное/makrustle-logo-wreath.png',
+        meta: 'PNG · 3D',
+        caption: {
+          ru: 'Новогодний логотип — еловый венок',
+          en: 'Holiday logo — pine wreath'
+        }
+      },
+      {
+        id: 'logo-sweater',
+        type: 'image',
+        name: 'makrustle-logo-sweater.png',
+        src: 'логотипичное/makrustle-logo-sweater.png',
+        meta: 'PNG · 3D',
+        caption: {
+          ru: 'Новогодний логотип — вязаный свитер',
+          en: 'Holiday logo — knit sweater'
+        }
+      },
+      {
+        id: 'logo-carabiner',
+        type: 'image',
+        name: 'makrustle-logo-carabiner.png',
+        src: 'логотипичное/makrustle-logo-carabiner.png',
+        meta: 'PNG · 3D',
+        caption: {
+          ru: 'Металлический логотип — карабин',
+          en: 'Metal carabiner logo'
+        }
       }
     ]
   }

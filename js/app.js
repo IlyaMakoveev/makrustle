@@ -710,14 +710,6 @@ function renderCasesFinder(container) {
             <button class="f-cap-btn ${finderState.viewMode === 'list' ? 'active' : ''}" onclick="setViewMode('list')" title="${escapeHtml(data.viewList)}">☰</button>
             <button class="f-cap-btn ${finderState.viewMode === 'columns' ? 'active' : ''}" onclick="setViewMode('columns')" title="${escapeHtml(data.viewCols)}">▥</button>
           </div>
-          ${route.view === 'root' ? `
-            <div class="f-capsule" role="group" aria-label="Filter">
-              <button class="f-cap-btn ${finderState.filterType === 'all' ? 'active' : ''}" onclick="setFinderFilter('all')">${escapeHtml(data.filterAll)}</button>
-              <button class="f-cap-btn ${finderState.filterType === 'case' ? 'active' : ''}" onclick="setFinderFilter('case')">${escapeHtml(data.filterCases)}</button>
-              <button class="f-cap-btn ${finderState.filterType === 'folder' ? 'active' : ''}" onclick="setFinderFilter('folder')">${escapeHtml(data.filterFolders)}</button>
-              <button class="f-cap-btn ${finderState.grouped ? 'active' : ''}" onclick="toggleFinderGrouping()" title="${escapeHtml(data.groupToggleTitle)}">⚏</button>
-            </div>
-          ` : ''}
           <div class="f-search-wrap">
             <svg class="f-search-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6">
               <circle cx="7" cy="7" r="4.5"></circle>

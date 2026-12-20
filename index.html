@@ -1,107 +1,258 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MakRustle</title>
-    <link rel="icon" href="./connect.png" type="image/png">
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <title>MakRustle — Graphic Designer (portfolio)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="description" content="Портфолио графического дизайнера Ильи Маковеева (MakRustle). Айдентика, плакаты, мерч, брендинг.">
+  <meta name="theme-color" content="#111111">
+  <meta name="color-scheme" content="dark">
+
+  <link rel="icon" href="assets/figma/btn-logo.svg">
+  <link rel="stylesheet" href="css/main.css?v=20261220">
 </head>
 <body>
-    <div id="desktop">
-        <!-- Top Bar -->
-        <header id="top-bar">
-            <div class="menu-left">
-                <div class="menu-item" style="color: var(--accent)">MakRustle
-                    <div class="dropdown">
-                        <div class="dropdown-item">About Me</div>
-                    </div>
-                </div>
-                <div class="menu-item">Work
-                    <div class="dropdown">
-                        <div class="dropdown-item">Скоро тут будет портфолио</div>
-                    </div>
-                </div>
-                <div class="menu-item">Contact
-                    <div class="dropdown">
-                        <div class="dropdown-item" data-link="https://t.me/makrustle">Telegram</div>
-                        <div class="dropdown-item" data-link="https://instagram.com/makrustle">Instagram</div>
-                        <div class="dropdown-item" data-link="https://pinterest.com/makrustle">Pinterest</div>
-                    </div>
-                </div>
-            </div>
-            <div class="menu-right">
-                <div id="clock">12:00 PM</div>
-            </div>
-        </header>
 
-        <!-- Desktop Icons -->
-        <div class="desktop-icons">
-            <div class="icon" onclick="openWindow('welcome')">
-                <div class="icon-image">
-                    <img src="./logo.png" alt="welcome" referrerPolicy="no-referrer">
-                </div>
-                <span class="icon-label">WELCOME</span>
-            </div>
-            <div class="icon" onclick="openWindow('connect')">
-                <div class="icon-image">
-                    <img src="./connect.png" alt="connect" referrerPolicy="no-referrer">
-                </div>
-                <span class="icon-label">CONNECT</span>
-            </div>
+  <!-- ================= LOADER SCREEN ================= -->
+  <div id="loader-screen">
+    <div class="loader-center">
+      <div class="loader-card">
+        <div class="loader-avatar">
+          <img src="assets/figma/avatar.png" alt="MakRustle" id="loader-avatar-img">
+        </div>
+        <div class="progress-bar-container">
+          <div id="progress-percent" style="font-size:11px;color:#666;font-weight:500;font-variant-numeric:tabular-nums;">
+            0%
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+          <div class="loader-meta" id="loader-meta-text">
+            Загружаем портфолио <strong>MakRustle</strong>…
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-powered">
+      Makoveev Ilya · <strong>Graphic Designer</strong>
+    </div>
+  </div>
+
+  <!-- ================= MAIN APP (FINDER) ================= -->
+  <div id="app-container">
+
+    <div class="finder-wrapper">
+      <div class="finder-window" id="finder-win">
+
+        <!-- macOS Menu Bar -->
+        <div class="menubar" data-menubar>
+
+          <!-- Logo & Brand Button -->
+          <div class="menu-item" id="menu-apple">
+            <button class="menu-btn menu-btn-brand" onclick="toggleMenu('menu-apple', event)">
+              <img src="assets/figma/btn-logo.svg" alt="logo" class="menubar-logo-img">
+              <span class="menubar-brand-name">MakRustle</span>
+            </button>
+            <ul class="menu-dropdown">
+              <li><button onclick="openAboutModal()"><span>Об авторе (Маковеев Илья)</span></button></li>
+              <li><button onclick="showToast('MakRustle · Graphic Designer')"><span>Системная информация…</span></button></li>
+              <li class="menu-divisor"></li>
+              <li><button onclick="triggerSleep()"><span>Сон</span></button></li>
+              <li><button onclick="location.reload()"><span>Перезагрузка</span></button></li>
+            </ul>
+          </div>
+
+          <!-- File -->
+          <div class="menu-item" id="menu-file">
+            <button class="menu-btn" onclick="toggleMenu('menu-file', event)" id="lbl-menu-file">Файл</button>
+            <ul class="menu-dropdown">
+              <li><button onclick="openCurrentSelectedItem()"><span>Открыть кейс</span><span class="shortcut">⌘O</span></button></li>
+              <li><button onclick="openCV()"><span>Открыть CV (.pdf)</span></button></li>
+              <li class="menu-divisor"></li>
+              <li><button onclick="minimizeWindow()"><span>Закрыть окно</span><span class="shortcut">⌘W</span></button></li>
+              <li><button onclick="openAboutModal()"><span>Информация о дизайнере</span><span class="shortcut">⌘I</span></button></li>
+            </ul>
+          </div>
+
+          <!-- Edit -->
+          <div class="menu-item" id="menu-edit">
+            <button class="menu-btn" onclick="toggleMenu('menu-edit', event)" id="lbl-menu-edit">Правка</button>
+            <ul class="menu-dropdown">
+              <li><button onclick="copyProfileUrl()"><span>Копировать ссылку</span><span class="shortcut">⌘C</span></button></li>
+              <li><button onclick="showToast('Всё выделено ✓')"><span>Выбрать всё</span><span class="shortcut">⌘A</span></button></li>
+            </ul>
+          </div>
+
+          <!-- View -->
+          <div class="menu-item" id="menu-view">
+            <button class="menu-btn" onclick="toggleMenu('menu-view', event)" id="lbl-menu-view">Вид</button>
+            <ul class="menu-dropdown">
+              <li><button onclick="setViewMode('columns')"><span id="vmode-cols">✓ колонки</span><span class="shortcut">⌘3</span></button></li>
+              <li><button onclick="setViewMode('icons')"><span id="vmode-icons">значки</span><span class="shortcut">⌘1</span></button></li>
+              <li><button onclick="setViewMode('list')"><span id="vmode-list">список</span><span class="shortcut">⌘2</span></button></li>
+            </ul>
+          </div>
+
+          <!-- Go -->
+          <div class="menu-item" id="menu-go">
+            <button class="menu-btn" onclick="toggleMenu('menu-go', event)" id="lbl-menu-go">Переход</button>
+            <ul class="menu-dropdown">
+              <li><button onclick="switchCategory('about')"><span id="lbl-go-about">Обо мне</span><span class="shortcut">⌘1</span></button></li>
+              <li><button onclick="switchCategory('cases')"><span id="lbl-go-cases">Кейсы</span><span class="shortcut">⌘2</span></button></li>
+              <li><button onclick="switchCategory('contacts')"><span id="lbl-go-contacts">Контакты</span><span class="shortcut">⌘3</span></button></li>
+              <li class="menu-divisor"></li>
+              <li><button onclick="window.open('https://t.me/makrustle','_blank')"><span>Telegram ↗</span></button></li>
+              <li><button onclick="window.open('https://dprofile.ru/makrustle','_blank')"><span>Dprofile ↗</span></button></li>
+            </ul>
+          </div>
+
+        </div><!-- /menubar -->
+
+        <!-- Titlebar -->
+        <div class="titlebar">
+          <div class="traffic-lights">
+            <button class="traffic-btn btn-close" onclick="minimizeWindow()" title="Close"><span>×</span></button>
+            <button class="traffic-btn btn-minimize" onclick="minimizeWindow()" title="Minimize"><span>–</span></button>
+            <button class="traffic-btn btn-zoom" onclick="zoomWindow()" title="Zoom"><span>+</span></button>
+          </div>
+          <div class="titlebar-center" onclick="openAboutModal()">
+            portfolio
+          </div>
         </div>
 
-        <!-- Windows -->
-        <div id="window-welcome" class="window" style="top: 60px; left: 118px; width: 360px;">
-            <div class="window-header">
-                <div class="window-controls">
-                    <div class="close-btn" onclick="closeWindow('welcome')">
-                        <i data-lucide=""></i>
-                    </div>
-                    <div class="maximize-btn" onclick="toggleMaximize('welcome')">
-                        <i data-lucide=""></i>
-                    </div>
+        <!-- Finder Body (Sidebar + Content) -->
+        <div class="finder-body" id="finder-body">
+
+          <!-- Left Column: Sidebar -->
+          <div class="finder-sidebar" id="finder-sidebar">
+            
+            <!-- Profile Card -->
+            <div class="profile-card">
+              <div class="profile-avatar-wrap">
+                <div class="profile-avatar-inner">
+                  <img src="assets/figma/avatar.png" alt="Маковеев Илья" class="profile-avatar-img">
                 </div>
-                <div class="window-title">Welcome</div>
+              </div>
+              <h2 class="profile-name" id="profile-name">Маковеев Илья</h2>
+              <div class="profile-role" id="profile-role">Графический дизайнер</div>
+              <p class="profile-bio" id="profile-bio">
+                Создаю понятные визуальные коммуникации для бизнеса, событий и целевой аудитории — не только эстетичные, но и решающие задачи заказчика. Использую AI-инструменты для автоматизации и ускорения дизайн-процессов. Есть опыт в UI/UX, веб-, моушен-дизайне, айдентике.
+              </p>
             </div>
-            <div class="window-content">
-                <div class="welcome-title">
-                    Привет,<br>
-                    меня зовут <span class="strikethrough">Илья</span> <span class="bold">MakRustle</span>
-                </div>
-                <div class="welcome-desc">
-                    Хз ваще что люди в дескрипшнах пишут,<br>
-                    но тут скоро будет моё портфолио
-                </div>
-                <div class="welcome-desc">
-                    Кликни по иконкам на главном экране,<br>
-                    чтобы открыть приложение
-                </div>
+
+            <!-- Navigation Buttons -->
+            <div class="sidebar-nav">
+              <button class="nav-btn active" onclick="switchCategory('about')" id="btn-nav-about">
+                <span class="nav-btn-icon"><img src="assets/figma/pencil.svg" alt="about"></span>
+                <span class="nav-btn-label" id="lbl-nav-about">Обо мне</span>
+                <span class="nav-btn-arrow">›</span>
+              </button>
+              <button class="nav-btn" onclick="switchCategory('cases')" id="btn-nav-cases">
+                <span class="nav-btn-icon"><img src="assets/figma/cases.svg" alt="cases"></span>
+                <span class="nav-btn-label" id="lbl-nav-cases">Кейсы</span>
+                <span class="nav-btn-arrow">›</span>
+              </button>
+              <button class="nav-btn" onclick="switchCategory('contacts')" id="btn-nav-contacts">
+                <span class="nav-btn-icon"><img src="assets/figma/user.svg" alt="contacts"></span>
+                <span class="nav-btn-label" id="lbl-nav-contacts">Контакты</span>
+                <span class="nav-btn-arrow">›</span>
+              </button>
             </div>
+
+          </div><!-- /finder-sidebar -->
+
+          <!-- Right Column: Content Inspector -->
+          <div class="finder-content" id="finder-content">
+            <!-- Dynamically populated by JS -->
+          </div><!-- /finder-content -->
+
+        </div><!-- /finder-body -->
+
+      </div><!-- /finder-window -->
+    </div><!-- /finder-wrapper -->
+
+    <!-- Bottom Bar from Figma -->
+    <div class="bottom-bar">
+      <div class="bottom-controls-row">
+        
+        <!-- Telegram Button -->
+        <a href="https://t.me/makrustle" target="_blank" class="bottom-btn bottom-btn-primary" id="btn-telegram">
+          <img src="assets/figma/tg.svg" alt="Telegram" class="btn-icon">
+          <span>Telegram ↗</span>
+        </a>
+
+        <!-- Dprofile Button -->
+        <a href="https://dprofile.ru/makrustle" target="_blank" class="bottom-btn bottom-btn-outline" id="btn-dprofile">
+          <img src="assets/figma/dprofile.svg" alt="Dprofile" class="btn-icon">
+          <span>Dprofile ↗</span>
+        </a>
+
+        <!-- CV Button -->
+        <a href="https://t.me/makrustle" target="_blank" class="bottom-btn bottom-btn-outline" id="btn-cv" onclick="openCV(event)">
+          <img src="assets/figma/cv.svg" alt="CV" class="btn-icon">
+          <span>CV ↗</span>
+        </a>
+
+        <!-- Language Switcher RU / EN -->
+        <div class="bottom-lang-switcher" role="group" aria-label="Language">
+          <button class="lang-pill active" onclick="setLanguage('ru')" id="btn-lang-ru">RU</button>
+          <button class="lang-pill" onclick="setLanguage('en')" id="btn-lang-en">EN</button>
         </div>
 
-        <div id="window-connect" class="window hidden" style="top: 120px; left: 200px; width: 400px;">
-            <div class="window-header">
-                <div class="window-controls">
-                    <div class="close-btn" onclick="closeWindow('connect')">
-                        <i data-lucide=""></i>
-                    </div>
-                    <div class="maximize-btn" onclick="toggleMaximize('connect')">
-                        <i data-lucide=""></i>
-                    </div>
-                </div>
-                <div class="window-title">Connect.png</div>
-            </div>
-            <div class="window-content">
-                <img src="./connect.png" alt="Connect" class="connect-img" referrerPolicy="no-referrer">
-            </div>
-        </div>
+      </div>
+
+      <!-- Footer text -->
+      <div class="bottom-footer-text">
+        Makoveev Ilya · Designer
+      </div>
     </div>
 
-    <script src="script.js"></script>
+  </div><!-- /app-container -->
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="about-modal">
+    <div class="about-modal" onclick="event.stopPropagation()">
+      <div class="about-logo">
+        <img src="assets/figma/avatar.png" alt="Маковеев Илья">
+      </div>
+      <div class="about-title">Маковеев Илья (MakRustle)</div>
+      <div class="about-sub">
+        Графический дизайнер<br>
+        г. Пенза · Удаленно<br>
+        AI-инструменты · Айдентика · Типографика
+      </div>
+      <button class="btn-modal-close" onclick="closeAboutModal()">Закрыть</button>
+    </div>
+  </div>
+
+  <!-- Quick Look Modal -->
+  <div class="modal-overlay ql-overlay" id="quicklook-modal" onclick="closeQuickLook()">
+    <div class="ql-window" onclick="event.stopPropagation()">
+      <div class="ql-header">
+        <div class="ql-header-left">
+          <button class="ql-close-btn" onclick="closeQuickLook()" title="Close (Esc)" aria-label="Close">×</button>
+          <span class="ql-title" id="ql-title">Preview</span>
+        </div>
+        <div class="ql-header-right">
+          <span class="ql-counter" id="ql-counter">1 / 1</span>
+          <div class="ql-nav-group">
+            <button class="ql-nav-btn" id="ql-prev-btn" onclick="stepQuickLook(-1)" aria-label="Previous">‹</button>
+            <button class="ql-nav-btn" id="ql-next-btn" onclick="stepQuickLook(1)" aria-label="Next">›</button>
+          </div>
+        </div>
+      </div>
+      <div class="ql-body" id="ql-body"></div>
+      <div class="ql-footer" id="ql-footer"></div>
+    </div>
+  </div>
+
+  <!-- Sleep -->
+  <div id="sleep-overlay" onclick="wakeFromSleep()"></div>
+
+  <!-- Toast -->
+  <div id="toast-msg"></div>
+
+  <script src="js/cases-data.js?v=20261220"></script>
+  <script src="js/app.js?v=20261220"></script>
 </body>
 </html>

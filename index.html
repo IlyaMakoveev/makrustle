@@ -9,7 +9,7 @@
   <meta name="color-scheme" content="dark">
 
   <link rel="icon" href="assets/figma/btn-logo.svg">
-  <link rel="stylesheet" href="css/main.css?v=20261220j">
+  <link rel="stylesheet" href="css/main.css?v=20261220k">
 </head>
 <body>
 
@@ -97,8 +97,7 @@
           <div class="menu-item" id="menu-go">
             <button class="menu-btn" onclick="toggleMenu('menu-go', event)" id="lbl-menu-go">Переход</button>
             <ul class="menu-dropdown">
-              <li><button onclick="switchCategory('about')"><span id="lbl-go-about">Обо мне</span><span class="shortcut">⌘1</span></button></li>
-              <li><button onclick="switchCategory('cases')"><span id="lbl-go-cases">Кейсы</span><span class="shortcut">⌘2</span></button></li>
+              <li><button onclick="switchCategory('cases')"><span id="lbl-go-cases">Кейсы</span><span class="shortcut">⌘1</span></button></li>
               <li class="menu-divisor"></li>
               <li><button onclick="window.open('https://t.me/makrustle','_blank')"><span>Telegram ↗</span></button></li>
               <li><button onclick="window.open('https://dprofile.ru/makrustle','_blank')"><span>Dprofile ↗</span></button></li>
@@ -139,21 +138,7 @@
               </p>
             </div>
 
-            <!-- Navigation Buttons -->
-            <div class="sidebar-nav">
-              <button class="nav-btn active" onclick="switchCategory('cases')" id="btn-nav-cases">
-                <span class="nav-btn-icon"><img src="assets/figma/cases.svg" alt="cases"></span>
-                <span class="nav-btn-label" id="lbl-nav-cases">Кейсы</span>
-                <span class="nav-btn-arrow">›</span>
-              </button>
-              <button class="nav-btn" onclick="switchCategory('about')" id="btn-nav-about">
-                <span class="nav-btn-icon"><img src="assets/figma/user.svg" alt="about"></span>
-                <span class="nav-btn-label" id="lbl-nav-about">Обо мне</span>
-                <span class="nav-btn-arrow">›</span>
-              </button>
-            </div>
-
-            <!-- Contacts in Sidebar (under About) -->
+            <!-- Contacts in Sidebar -->
             <div class="sidebar-contacts" id="sidebar-contacts"></div>
 
           </div><!-- /finder-sidebar -->
@@ -250,6 +235,6 @@
   <div id="toast-msg"></div>
 
   <script src="js/cases-data.js?v=20261220g"></script>
-  <script src="js/app.js?v=20261220j"></script>
+  <script src="js/app.js?v=20261220k"></script>
 </body>
 </html>

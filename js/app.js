@@ -868,17 +868,13 @@ function setLanguage(lang) {
   document.getElementById('profile-name').textContent = data.name;
   document.getElementById('profile-role').textContent = data.role;
   document.getElementById('profile-bio').textContent = data.bio;
-  document.getElementById('lbl-nav-about').textContent = data.navAbout;
-  document.getElementById('lbl-nav-cases').textContent = data.navCases;
 
   document.getElementById('lbl-menu-file').textContent = data.menuFile;
   document.getElementById('lbl-menu-edit').textContent = data.menuEdit;
   document.getElementById('lbl-menu-view').textContent = data.menuView;
   document.getElementById('lbl-menu-go').textContent = data.menuGo;
 
-  const goAbout = document.getElementById('lbl-go-about');
   const goCases = document.getElementById('lbl-go-cases');
-  if (goAbout) goAbout.textContent = data.navAbout;
   if (goCases) goCases.textContent = data.navCases;
 
   syncViewMenuCheckmarks();
@@ -1019,8 +1015,6 @@ function setViewMode(mode) {
 document.addEventListener('DOMContentLoaded', () => {
   runLoader();
   setLanguage('ru');
-  const hash = (window.location.hash || '').replace('#', '');
-  const initialTab = hash === 'about' ? 'about' : 'cases';
-  switchCategory(initialTab);
+  switchCategory('cases');
 });
 

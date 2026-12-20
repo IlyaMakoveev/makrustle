@@ -291,15 +291,75 @@ function renderScreenMockup(variant) {
     <div class="macos-file-thumb macos-file-screen">
       <div class="screen-mock-bar">
         <span></span><span></span><span></span>
-      </div>
+        <a href="https://t.me/makrustle" target="_blank" class="contact-card" onclick="openCV(event)">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </span>
+        <span class="contact-info">
+          <span class="contact-label">${isRu ? 'Резюме (CV)' : 'Resume (CV)'}</span>
+          <span class="contact-value">CV (.pdf)</span>
+        </span>
+        <span class="contact-arrow">↗</span>
+      </a>
+    </div>
       <div class="screen-mock-grid">
         <div class="screen-mock-side"></div>
         <div class="screen-mock-main">
           <div class="screen-mock-line accent" style="background:${accentColor};"></div>
           <div class="screen-mock-line"></div>
           <div class="screen-mock-line" style="width:72%;"></div>
-        </div>
-      </div>
+          <a href="https://t.me/makrustle" target="_blank" class="contact-card" onclick="openCV(event)">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </span>
+        <span class="contact-info">
+          <span class="contact-label">${isRu ? 'Резюме (CV)' : 'Resume (CV)'}</span>
+          <span class="contact-value">CV (.pdf)</span>
+        </span>
+        <span class="contact-arrow">↗</span>
+      </a>
+    </div>
+        <a href="https://t.me/makrustle" target="_blank" class="contact-card" onclick="openCV(event)">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </span>
+        <span class="contact-info">
+          <span class="contact-label">${isRu ? 'Резюме (CV)' : 'Resume (CV)'}</span>
+          <span class="contact-value">CV (.pdf)</span>
+        </span>
+        <span class="contact-arrow">↗</span>
+      </a>
+    </div>
+      <a href="https://t.me/makrustle" target="_blank" class="contact-card" onclick="openCV(event)">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </span>
+        <span class="contact-info">
+          <span class="contact-label">${isRu ? 'Резюме (CV)' : 'Resume (CV)'}</span>
+          <span class="contact-value">CV (.pdf)</span>
+        </span>
+        <span class="contact-arrow">↗</span>
+      </a>
     </div>
   `;
 }
@@ -323,6 +383,21 @@ function renderItemIcon(item) {
     <div class="macos-file-thumb macos-file-doc">
       <div class="doc-lines"><span></span><span></span><span></span></div>
       <span class="doc-ext-badge">${ext}</span>
+      <a href="https://t.me/makrustle" target="_blank" class="contact-card" onclick="openCV(event)">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </span>
+        <span class="contact-info">
+          <span class="contact-label">${isRu ? 'Резюме (CV)' : 'Resume (CV)'}</span>
+          <span class="contact-value">CV (.pdf)</span>
+        </span>
+        <span class="contact-arrow">↗</span>
+      </a>
     </div>
   `;
 }
@@ -458,16 +533,76 @@ function renderQuickLook() {
         <div style="display:flex;align-items:center;justify-content:space-between;color:#8E8E96;font-size:11px;">
           <span>● REC PREVIEW</span>
           <span>${escapeHtml(item.meta || '')}</span>
-        </div>
+          <a href="https://t.me/makrustle" target="_blank" class="contact-card" onclick="openCV(event)">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </span>
+        <span class="contact-info">
+          <span class="contact-label">${isRu ? 'Резюме (CV)' : 'Resume (CV)'}</span>
+          <span class="contact-value">CV (.pdf)</span>
+        </span>
+        <span class="contact-arrow">↗</span>
+      </a>
+    </div>
         <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;">
           <div style="width:52px;height:52px;border-radius:50%;background:${accent};display:flex;align-items:center;justify-content:center;color:#FFF;font-size:18px;box-shadow:0 8px 24px rgba(0,0,0,0.45);">▶</div>
           <div style="font-size:14px;font-weight:700;color:#F0F0F5;">${escapeHtml(label)}</div>
           <div style="font-size:11.5px;color:#9E9EA6;max-width:420px;">${escapeHtml(t(item.caption || ''))}</div>
-        </div>
+          <a href="https://t.me/makrustle" target="_blank" class="contact-card" onclick="openCV(event)">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </span>
+        <span class="contact-info">
+          <span class="contact-label">${isRu ? 'Резюме (CV)' : 'Resume (CV)'}</span>
+          <span class="contact-value">CV (.pdf)</span>
+        </span>
+        <span class="contact-arrow">↗</span>
+      </a>
+    </div>
         <div style="height:4px;background:#2A2A30;border-radius:999px;overflow:hidden;">
           <div style="width:38%;height:100%;background:${accent};"></div>
-        </div>
-      </div>
+          <a href="https://t.me/makrustle" target="_blank" class="contact-card" onclick="openCV(event)">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </span>
+        <span class="contact-info">
+          <span class="contact-label">${isRu ? 'Резюме (CV)' : 'Resume (CV)'}</span>
+          <span class="contact-value">CV (.pdf)</span>
+        </span>
+        <span class="contact-arrow">↗</span>
+      </a>
+    </div>
+        <a href="https://t.me/makrustle" target="_blank" class="contact-card" onclick="openCV(event)">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </span>
+        <span class="contact-info">
+          <span class="contact-label">${isRu ? 'Резюме (CV)' : 'Resume (CV)'}</span>
+          <span class="contact-value">CV (.pdf)</span>
+        </span>
+        <span class="contact-arrow">↗</span>
+      </a>
+    </div>
     `;
   }
 
@@ -553,7 +688,22 @@ function renderFinderStageHtml() {
                   <div class="f-list-name-cell">
                     <div class="f-list-mini-icon">${renderItemIcon(item)}</div>
                     <span>${escapeHtml(label)}</span>
-                  </div>
+                    <a href="https://t.me/makrustle" target="_blank" class="contact-card" onclick="openCV(event)">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </span>
+        <span class="contact-info">
+          <span class="contact-label">${isRu ? 'Резюме (CV)' : 'Resume (CV)'}</span>
+          <span class="contact-value">CV (.pdf)</span>
+        </span>
+        <span class="contact-arrow">↗</span>
+      </a>
+    </div>
                 </td>
                 <td class="f-list-muted">${escapeHtml(getItemKindLabel(item))}</td>
                 <td class="f-list-muted">${escapeHtml(item.year || '—')}</td>
@@ -580,7 +730,22 @@ function renderFinderStageHtml() {
               </button>
             `;
           }).join('')}
-        </div>
+          <a href="https://t.me/makrustle" target="_blank" class="contact-card" onclick="openCV(event)">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </span>
+        <span class="contact-info">
+          <span class="contact-label">${isRu ? 'Резюме (CV)' : 'Resume (CV)'}</span>
+          <span class="contact-value">CV (.pdf)</span>
+        </span>
+        <span class="contact-arrow">↗</span>
+      </a>
+    </div>
         <div class="f-col-preview">
           ${preview ? `
             <div style="margin-bottom:4px;">${renderItemIcon(preview)}</div>
@@ -591,8 +756,38 @@ function renderFinderStageHtml() {
               ${preview.type === 'folder' || preview.type === 'case' ? (currentLang === 'ru' ? 'Открыть' : 'Open') : 'Quick Look'}
             </button>
           ` : ''}
-        </div>
-      </div>
+          <a href="https://t.me/makrustle" target="_blank" class="contact-card" onclick="openCV(event)">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </span>
+        <span class="contact-info">
+          <span class="contact-label">${isRu ? 'Резюме (CV)' : 'Resume (CV)'}</span>
+          <span class="contact-value">CV (.pdf)</span>
+        </span>
+        <span class="contact-arrow">↗</span>
+      </a>
+    </div>
+        <a href="https://t.me/makrustle" target="_blank" class="contact-card" onclick="openCV(event)">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </span>
+        <span class="contact-info">
+          <span class="contact-label">${isRu ? 'Резюме (CV)' : 'Resume (CV)'}</span>
+          <span class="contact-value">CV (.pdf)</span>
+        </span>
+        <span class="contact-arrow">↗</span>
+      </a>
+    </div>
     `;
   }
 
@@ -695,9 +890,39 @@ function renderCasesFinder(container) {
         <div class="f-nav-pill">
           <button class="f-nav-btn" onclick="finderBack()" ${canBack ? '' : 'disabled'} aria-label="Back">‹</button>
           <button class="f-nav-btn" onclick="finderForward()" ${canForward ? '' : 'disabled'} aria-label="Forward">›</button>
-        </div>
+          <a href="https://t.me/makrustle" target="_blank" class="contact-card" onclick="openCV(event)">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </span>
+        <span class="contact-info">
+          <span class="contact-label">${isRu ? 'Резюме (CV)' : 'Resume (CV)'}</span>
+          <span class="contact-value">CV (.pdf)</span>
+        </span>
+        <span class="contact-arrow">↗</span>
+      </a>
+    </div>
         <div class="f-folder-title">${escapeHtml(titleText)}</div>
-      </div>
+        <a href="https://t.me/makrustle" target="_blank" class="contact-card" onclick="openCV(event)">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </span>
+        <span class="contact-info">
+          <span class="contact-label">${isRu ? 'Резюме (CV)' : 'Resume (CV)'}</span>
+          <span class="contact-value">CV (.pdf)</span>
+        </span>
+        <span class="contact-arrow">↗</span>
+      </a>
+    </div>
 
       <div class="f-toolbar-right">
         ${route.view === 'case' ? (() => {
@@ -709,7 +934,22 @@ function renderCasesFinder(container) {
             <button class="f-cap-btn ${finderState.viewMode === 'icons' ? 'active' : ''}" onclick="setViewMode('icons')" title="${escapeHtml(data.viewIcons)}">⊞</button>
             <button class="f-cap-btn ${finderState.viewMode === 'list' ? 'active' : ''}" onclick="setViewMode('list')" title="${escapeHtml(data.viewList)}">☰</button>
             <button class="f-cap-btn ${finderState.viewMode === 'columns' ? 'active' : ''}" onclick="setViewMode('columns')" title="${escapeHtml(data.viewCols)}">▥</button>
-          </div>
+            <a href="https://t.me/makrustle" target="_blank" class="contact-card" onclick="openCV(event)">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </span>
+        <span class="contact-info">
+          <span class="contact-label">${isRu ? 'Резюме (CV)' : 'Resume (CV)'}</span>
+          <span class="contact-value">CV (.pdf)</span>
+        </span>
+        <span class="contact-arrow">↗</span>
+      </a>
+    </div>
           <div class="f-search-wrap">
             <svg class="f-search-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6">
               <circle cx="7" cy="7" r="4.5"></circle>
@@ -717,13 +957,73 @@ function renderCasesFinder(container) {
             </svg>
             <input id="f-search-input" class="f-search-input" type="text" value="${escapeHtml(finderState.searchQuery)}" placeholder="${escapeHtml(data.searchPlaceholder)}" oninput="onFinderSearchInput(this.value)">
             <button id="f-search-clear" class="f-search-clear ${finderState.searchQuery ? 'visible' : ''}" onclick="clearFinderSearch()" aria-label="Clear">×</button>
-          </div>
+            <a href="https://t.me/makrustle" target="_blank" class="contact-card" onclick="openCV(event)">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </span>
+        <span class="contact-info">
+          <span class="contact-label">${isRu ? 'Резюме (CV)' : 'Resume (CV)'}</span>
+          <span class="contact-value">CV (.pdf)</span>
+        </span>
+        <span class="contact-arrow">↗</span>
+      </a>
+    </div>
         `}
-      </div>
+        <a href="https://t.me/makrustle" target="_blank" class="contact-card" onclick="openCV(event)">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </span>
+        <span class="contact-info">
+          <span class="contact-label">${isRu ? 'Резюме (CV)' : 'Resume (CV)'}</span>
+          <span class="contact-value">CV (.pdf)</span>
+        </span>
+        <span class="contact-arrow">↗</span>
+      </a>
+    </div>
+      <a href="https://t.me/makrustle" target="_blank" class="contact-card" onclick="openCV(event)">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </span>
+        <span class="contact-info">
+          <span class="contact-label">${isRu ? 'Резюме (CV)' : 'Resume (CV)'}</span>
+          <span class="contact-value">CV (.pdf)</span>
+        </span>
+        <span class="contact-arrow">↗</span>
+      </a>
     </div>
 
     <div class="f-stage ${route.view === 'case' ? 'f-stage--embed' : ''}" id="f-stage">
       ${renderFinderStageHtml()}
+      <a href="https://t.me/makrustle" target="_blank" class="contact-card" onclick="openCV(event)">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </span>
+        <span class="contact-info">
+          <span class="contact-label">${isRu ? 'Резюме (CV)' : 'Resume (CV)'}</span>
+          <span class="contact-value">CV (.pdf)</span>
+        </span>
+        <span class="contact-arrow">↗</span>
+      </a>
     </div>
 
     <div class="f-pathbar">
@@ -741,8 +1041,38 @@ function renderCasesFinder(container) {
             <button class="f-crumb-btn ${isLast ? 'current' : ''}" ${isLast ? 'disabled' : `onclick="openFinderRoute(${arg})"`}>${escapeHtml(c.label)}</button>
           `;
         }).join('')}
-      </div>
+        <a href="https://t.me/makrustle" target="_blank" class="contact-card" onclick="openCV(event)">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </span>
+        <span class="contact-info">
+          <span class="contact-label">${isRu ? 'Резюме (CV)' : 'Resume (CV)'}</span>
+          <span class="contact-value">CV (.pdf)</span>
+        </span>
+        <span class="contact-arrow">↗</span>
+      </a>
+    </div>
       <div id="f-path-count">${itemCount} ${escapeHtml(data.itemsCount)}</div>
+      <a href="https://t.me/makrustle" target="_blank" class="contact-card" onclick="openCV(event)">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </span>
+        <span class="contact-info">
+          <span class="contact-label">${isRu ? 'Резюме (CV)' : 'Resume (CV)'}</span>
+          <span class="contact-value">CV (.pdf)</span>
+        </span>
+        <span class="contact-arrow">↗</span>
+      </a>
     </div>
   `;
 }
@@ -805,6 +1135,21 @@ function renderSidebarContacts() {
         <span class="contact-info">
           <span class="contact-label">Email</span>
           <span class="contact-value">hello@makrustle.ru</span>
+        </span>
+        <span class="contact-arrow">↗</span>
+      </a>
+      <a href="https://t.me/makrustle" target="_blank" class="contact-card" onclick="openCV(event)">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </span>
+        <span class="contact-info">
+          <span class="contact-label">${isRu ? 'Резюме (CV)' : 'Resume (CV)'}</span>
+          <span class="contact-value">CV (.pdf)</span>
         </span>
         <span class="contact-arrow">↗</span>
       </a>

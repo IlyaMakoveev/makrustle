@@ -948,6 +948,11 @@ html, body {
   margin-bottom: 10px;
 }
 
+.sysinfo-dot-muted {
+  background: #55555B;
+  cursor: default;
+}
+
 .sysinfo-logo {
   display: flex;
   align-items: center;

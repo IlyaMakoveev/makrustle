@@ -50,6 +50,69 @@
 
 window.CASES_ITEMS = [
   /* ----------------------------------------------------------
+     0. CASE: SECON’2025 (macOS App Icon -> standalone case site)
+     ---------------------------------------------------------- */
+  {
+    id: 'secon-2025',
+    type: 'case',
+    title: { ru: 'SECON’2025', en: 'SECON’2025' },
+    subtitle: {
+      ru: 'Промпт индустрии · Айдентика конференции · 2025',
+      en: 'Industry Prompt · Conference Identity · 2025'
+    },
+    tagline: {
+      ru: 'Айдентика / 3D-иллюстрации / Носители',
+      en: 'Identity / 3D Illustrations / Carriers'
+    },
+    year: '2025',
+    role: 'Graphic & Identity Designer',
+    badge: { ru: 'ИНТЕРАКТИВНЫЙ КЕЙС', en: 'INTERACTIVE CASE' },
+    group: { ru: 'Приложения (Кейсы)', en: 'Applications (Cases)' },
+    icon: {
+      gradient: 'linear-gradient(155deg, #0D2035 0%, #030B13 100%)',
+      image: 'cases/secon-2025/art/mark-480.webp',
+      imagePadding: '8px'
+    },
+    bannerGradient: 'linear-gradient(145deg, #030B13 0%, #143B61 100%)',
+    description: {
+      ru: 'SECON’2025 — «Промпт индустрии». Айдентика, библиотека 3D-иллюстраций и носители XIII международной конференции разработчиков ПО в Пензе (26–27 сентября).',
+      en: 'SECON’2025 — "Industry Prompt". Brand identity, 3D illustration library, and physical/digital carriers for the XIII International Software Developers Conference in Penza (Sept 26–27).'
+    },
+    tasks: {
+      ru: [
+        'Концепция и визуальная система «Промпт индустрии»',
+        'Библиотека 3D-иллюстраций и интерактивный просмотр',
+        'Носители, навигация и оформление конференции'
+      ],
+      en: [
+        'Concept and "Industry Prompt" visual system',
+        '3D illustration library and interactive showcase',
+        'Event carriers, wayfinding, and conference design'
+      ]
+    },
+    gallery: [
+      {
+        title: 'SECON_2025_Mark.webp',
+        src: 'cases/secon-2025/art/mark-480.webp',
+        caption: {
+          ru: 'Ключевой знак SECON’2025',
+          en: 'SECON’2025 core emblem'
+        }
+      },
+      {
+        title: 'SECON_2025_Cut_Mark.webp',
+        src: 'cases/secon-2025/art/cut-mark-1024.webp',
+        caption: {
+          ru: 'Графический объект обложки SECON’2025',
+          en: 'SECON’2025 cover graphic object'
+        }
+      }
+    ],
+    externalUrl: 'cases/secon-2025/',
+    externalLabel: { ru: 'Открыть интерактивный кейс ↗', en: 'Open interactive case ↗' }
+  },
+
+  /* ----------------------------------------------------------
      1. CASE: САЛЮТ ВЕРА (macOS App Icon)
      ---------------------------------------------------------- */
   {

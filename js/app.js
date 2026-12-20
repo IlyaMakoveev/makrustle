@@ -371,7 +371,13 @@ function handleFinderItemClick(id, event) {
   finderState.selectedId = id;
 
   if (item.type === 'case') {
-    openFinderRoute({ view: 'case', caseId: item.id });
+    if (item.externalUrl && !item.externalUrl.startsWith('http')) {
+      openFinderRoute({ view: 'case', caseId: item.id });
+    } else if (item.externalUrl) {
+      window.open(item.externalUrl, '_blank');
+    } else if (Array.isArray(item.gallery) && item.gallery.length) {
+      openCaseGalleryQuickLook(item.id, 0);
+    }
     return;
   }
   if (item.type === 'folder') {
@@ -508,70 +514,17 @@ function renderFinderStageHtml() {
     const found = findNodeWithParents(route.caseId);
     if (!found) return `<div class="f-empty-state">${escapeHtml(data.emptyFolder)}</div>`;
     const item = found.item;
-    const tasks = Array.isArray(t(item.tasks)) ? t(item.tasks) : [];
-    const gallery = Array.isArray(item.gallery) ? item.gallery : [];
-
-    return `
-      <div class="f-case-detail">
-        <div class="f-case-hero" style="background:${item.bannerGradient || 'linear-gradient(158deg, #1A1A1A 0%, #2F80ED 100%)'};">
-          ${renderMacosAppIcon(item)}
-          <div class="f-case-hero-meta">
-            ${item.badge ? `<span class="f-case-badge">${escapeHtml(t(item.badge))}</span>` : ''}
-            <h1 class="f-case-title">${escapeHtml(t(item.title))}</h1>
-            <div class="f-case-sub">${escapeHtml(t(item.subtitle || ''))}</div>
-          </div>
-        </div>
-
-        <div class="f-case-info-grid">
-          <div>
-            <div class="f-info-label">${escapeHtml(data.roleLabel)}</div>
-            <div class="f-info-val">${escapeHtml(item.role || 'Designer')}</div>
-          </div>
-          <div>
-            <div class="f-info-label">${escapeHtml(data.yearLabel)}</div>
-            <div class="f-info-val">${escapeHtml(item.year || '2025')}</div>
-          </div>
-          <div>
-            <div class="f-info-label">${escapeHtml(data.colKind)}</div>
-            <div class="f-info-val">${escapeHtml(t(item.tagline || data.kindCase))}</div>
-          </div>
-        </div>
-
-        <div class="f-case-desc">${escapeHtml(t(item.description || ''))}</div>
-
-        ${tasks.length ? `
-          <div class="f-case-tasks">
-            <div class="f-case-tasks-title">${escapeHtml(data.tasksLabel)}</div>
-            ${tasks.map(task => `<div class="f-case-task-item">• ${escapeHtml(task)}</div>`).join('')}
-          </div>
-        ` : ''}
-
-        ${gallery.length ? `
-          <div>
-            <div class="f-case-tasks-title" style="margin-bottom:8px;">${escapeHtml(data.galleryTitle)}</div>
-            <div class="f-case-gallery">
-              ${gallery.map((g, idx) => `
-                <button class="f-gallery-card" onclick="openCaseGalleryQuickLook('${escapeHtml(item.id)}', ${idx})">
-                  <div class="f-gallery-thumb">
-                    <img src="${escapeHtml(g.src)}" alt="${escapeHtml(g.title || '')}" loading="lazy">
-                  </div>
-                  <div class="f-gallery-caption">${escapeHtml(g.title || t(g.caption || ''))}</div>
-                </button>
-              `).join('')}
-            </div>
-          </div>
-        ` : ''}
-
-        <div class="f-case-actions">
-          <button class="f-btn-secondary" onclick="finderBack()">${escapeHtml(data.backToCases)}</button>
-          ${item.externalUrl ? `
-            <a href="${escapeHtml(item.externalUrl)}" target="_blank" class="btn-action-blue">
-              ${escapeHtml(t(item.externalLabel || data.openExternal))}
-            </a>
-          ` : ''}
-        </div>
-      </div>
-    `;
+    if (item.externalUrl && !item.externalUrl.startsWith('http')) {
+      return `
+        <iframe
+          class="f-case-iframe"
+          src="${escapeHtml(item.externalUrl)}"
+          title="${escapeHtml(t(item.title))}"
+          allowfullscreen
+        ></iframe>
+      `;
+    }
+    return `<div class="f-empty-state">${escapeHtml(data.emptyFolder)}</div>`;
   }
 
   const items = getActiveFolderItems();
@@ -738,7 +691,11 @@ function renderCasesFinder(container) {
       </div>
 
       <div class="f-toolbar-right">
-        ${route.view !== 'case' ? `
+        ${route.view === 'case' ? (() => {
+          const found = findNodeWithParents(route.caseId);
+          const url = found && found.item.externalUrl;
+          return url ? `<a class="f-cap-btn" href="${escapeHtml(url)}" target="_blank" style="text-decoration:none;border:1px solid #38383C;background:#28282B;height:28px;padding:0 11px;">${escapeHtml(currentLang === 'ru' ? 'В новой вкладке ↗' : 'Open in tab ↗')}</a>` : '';
+        })() : `
           <div class="f-capsule" role="group" aria-label="View mode">
             <button class="f-cap-btn ${finderState.viewMode === 'icons' ? 'active' : ''}" onclick="setViewMode('icons')" title="${escapeHtml(data.viewIcons)}">⊞</button>
             <button class="f-cap-btn ${finderState.viewMode === 'list' ? 'active' : ''}" onclick="setViewMode('list')" title="${escapeHtml(data.viewList)}">☰</button>
@@ -760,11 +717,11 @@ function renderCasesFinder(container) {
             <input id="f-search-input" class="f-search-input" type="text" value="${escapeHtml(finderState.searchQuery)}" placeholder="${escapeHtml(data.searchPlaceholder)}" oninput="onFinderSearchInput(this.value)">
             <button id="f-search-clear" class="f-search-clear ${finderState.searchQuery ? 'visible' : ''}" onclick="clearFinderSearch()" aria-label="Clear">×</button>
           </div>
-        ` : ''}
+        `}
       </div>
     </div>
 
-    <div class="f-stage" id="f-stage">
+    <div class="f-stage ${route.view === 'case' ? 'f-stage--embed' : ''}" id="f-stage">
       ${renderFinderStageHtml()}
     </div>
 

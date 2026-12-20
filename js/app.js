@@ -117,7 +117,7 @@ const PORTFOLIO_DATA = {
 };
 
 let currentLang = 'ru';
-let currentTab = 'about'; // 'about' | 'cases' | 'contacts'
+let currentTab = 'about'; // 'about' | 'cases'
 
 const finderState = {
   history: [{ view: 'root' }],
@@ -830,42 +830,33 @@ function renderContent() {
           </a>
         </div>
       </div>
-    `;
-  } else {
-    // Contacts view
-    container.innerHTML = `
-      <div class="content-project-banner" style="background: linear-gradient(158deg, #1A1A1A 0%, #2F80ED 100%);">
-        <span class="banner-tag">GET IN TOUCH</span>
-        <h1 class="banner-title" style="font-size: 20px;">@MAKRUSTLE</h1>
-        <div class="banner-sub">${data.contactsSub}</div>
-      </div>
 
-      <div class="content-title">${data.contactsTitle}</div>
-      <div class="content-subtitle">Telegram · Dprofile · Email</div>
+      <!-- Classic iPod Interactive Widget -->
+      <div class="ipod-section">
+        <div class="ipod-device" id="ipod-device" tabindex="0" aria-label="iPod Classic">
+          <div class="ipod-screen-bezel">
+            <div class="ipod-screen" id="ipod-screen">
+              <!-- Rendered by renderIpodScreen() -->
+            </div>
+          </div>
 
-      <div class="content-meta-table" style="margin-top: 10px;">
-        <div class="meta-row">
-          <span class="meta-label">Telegram:</span>
-          <span class="meta-val"><a href="https://t.me/makrustle" target="_blank" style="color: #2F80ED; text-decoration: none;">@makrustle ↗</a></span>
-        </div>
-        <div class="meta-row">
-          <span class="meta-label">Dprofile:</span>
-          <span class="meta-val"><a href="https://dprofile.ru/makrustle" target="_blank" style="color: #2F80ED; text-decoration: none;">dprofile.ru/makrustle ↗</a></span>
-        </div>
-        <div class="meta-row">
-          <span class="meta-label">Channel:</span>
-          <span class="meta-val"><a href="https://t.me/makfolio" target="_blank" style="color: #2F80ED; text-decoration: none;">t.me/makfolio ↗</a></span>
-        </div>
-        <div class="meta-row">
-          <span class="meta-label">Email:</span>
-          <span class="meta-val"><a href="mailto:hello@makrustle.ru" style="color: #F0F0F0; text-decoration: none;">hello@makrustle.ru</a></span>
+          <div class="ipod-wheel" id="ipod-wheel">
+            <button class="ipod-wheel-btn ipod-btn-top" onclick="ipodWheelPress('up')" aria-label="Menu / Up">MENU</button>
+            <button class="ipod-wheel-btn ipod-btn-left" onclick="ipodWheelPress('left')" aria-label="Previous / Left">
+              <svg viewBox="0 0 24 14" width="15" height="10" fill="currentColor"><path d="M2 1v12H0V1h2zm11 0v12L3 7l10-6zm11 0v12L14 7l10-6z"/></svg>
+            </button>
+            <button class="ipod-wheel-btn ipod-btn-right" onclick="ipodWheelPress('right')" aria-label="Next / Right">
+              <svg viewBox="0 0 24 14" width="15" height="10" fill="currentColor"><path d="M22 1v12h2V1h-2zM11 1v12l10-6-10-6zM0 1v12l10-6L0 1z"/></svg>
+            </button>
+            <button class="ipod-wheel-btn ipod-btn-bottom" onclick="ipodWheelPress('down')" aria-label="Play / Pause / Down">
+              <svg viewBox="0 0 24 14" width="16" height="10" fill="currentColor"><path d="M2 1l9 6-9 6V1zm12 0h3v12h-3V1zm5 0h3v12h-3V1z"/></svg>
+            </button>
+            <button class="ipod-center-btn" onclick="ipodWheelPress('select')" aria-label="Select"></button>
+          </div>
         </div>
       </div>
-
-      <a href="https://t.me/makrustle" target="_blank" class="btn-action-blue" style="margin-top: 20px;">
-        Написать в Telegram ↗
-      </a>
     `;
+    renderIpodScreen();
   }
 }
 
@@ -877,12 +868,10 @@ function switchCategory(tab) {
 
   const btnAbout = document.getElementById('btn-nav-about');
   const btnCases = document.getElementById('btn-nav-cases');
-  const btnContacts = document.getElementById('btn-nav-contacts');
   const finderBody = document.getElementById('finder-body');
 
   if (btnAbout) btnAbout.classList.toggle('active', tab === 'about');
   if (btnCases) btnCases.classList.toggle('active', tab === 'cases');
-  if (btnContacts) btnContacts.classList.toggle('active', tab === 'contacts');
   if (finderBody) finderBody.setAttribute('data-tab', tab);
 
   if (window.history && window.history.replaceState) {
@@ -909,7 +898,6 @@ function setLanguage(lang) {
   document.getElementById('profile-bio').textContent = data.bio;
   document.getElementById('lbl-nav-about').textContent = data.navAbout;
   document.getElementById('lbl-nav-cases').textContent = data.navCases;
-  document.getElementById('lbl-nav-contacts').textContent = data.navContacts;
 
   document.getElementById('lbl-menu-file').textContent = data.menuFile;
   document.getElementById('lbl-menu-edit').textContent = data.menuEdit;
@@ -918,10 +906,8 @@ function setLanguage(lang) {
 
   const goAbout = document.getElementById('lbl-go-about');
   const goCases = document.getElementById('lbl-go-cases');
-  const goContacts = document.getElementById('lbl-go-contacts');
   if (goAbout) goAbout.textContent = data.navAbout;
   if (goCases) goCases.textContent = data.navCases;
-  if (goContacts) goContacts.textContent = data.navContacts;
 
   syncViewMenuCheckmarks();
   renderContent();
@@ -1061,6 +1047,497 @@ document.addEventListener('DOMContentLoaded', () => {
   runLoader();
   setLanguage('ru');
   const hash = (window.location.hash || '').replace('#', '');
-  const initialTab = (hash === 'cases' || hash === 'contacts') ? hash : 'about';
+  const initialTab = hash === 'cases' ? 'cases' : 'about';
   switchCategory(initialTab);
+});
+
+/* ============================================================
+   CLASSIC iPOD PLAYER + SNAKE GAME
+   ============================================================ */
+const IPOD_TRACKS = [
+  {
+    title: 'Maestro',
+    artist: 'FRIENDLY THUG 52 NGG',
+    album: 'Graf Monte-Cristo',
+    cover: 'assets/ipod/cover-maestro.png',
+    duration: 150,
+    elapsed: 61
+  },
+  {
+    title: 'Prompt Industry',
+    artist: 'MakRustle',
+    album: 'SECON’2025 OST',
+    cover: 'cases/secon-2025/art/mark-480.webp',
+    duration: 194,
+    elapsed: 42
+  },
+  {
+    title: 'Midnight Grid',
+    artist: 'Makoveev Ilya',
+    album: 'Portfolio Tape',
+    cover: 'assets/figma/avatar.png',
+    duration: 168,
+    elapsed: 18
+  }
+];
+
+const ipodState = {
+  screen: 'menu', // 'menu' | 'music' | 'nowplaying' | 'snake' | 'about'
+  menuStack: ['root'],
+  selectedIndex: 0,
+  trackIndex: 0,
+  playing: true,
+  elapsed: 61,
+  timer: null,
+  snake: {
+    running: false,
+    gameOver: false,
+    score: 0,
+    highScore: 0,
+    dir: { x: 1, y: 0 },
+    nextDir: { x: 1, y: 0 },
+    body: [{ x: 6, y: 6 }, { x: 5, y: 6 }, { x: 4, y: 6 }],
+    food: { x: 12, y: 6 },
+    loop: null
+  }
+};
+
+function getIpodMenuItems(menuId) {
+  const isRu = currentLang === 'ru';
+  if (menuId === 'music') {
+    return IPOD_TRACKS.map((tr, i) => ({
+      id: 'track-' + i,
+      label: tr.title,
+      sub: tr.artist,
+      action: () => {
+        ipodState.trackIndex = i;
+        ipodState.elapsed = tr.elapsed;
+        ipodState.playing = true;
+        ipodState.screen = 'nowplaying';
+        startIpodTrackTimer();
+        renderIpodScreen();
+      }
+    }));
+  }
+  return [
+    {
+      id: 'music',
+      label: isRu ? 'Музыка' : 'Music',
+      preview: 'music',
+      action: () => {
+        ipodState.menuStack.push('music');
+        ipodState.selectedIndex = 0;
+        renderIpodScreen();
+      }
+    },
+    {
+      id: 'nowplaying',
+      label: isRu ? 'Сейчас играет' : 'Now Playing',
+      preview: 'nowplaying',
+      action: () => {
+        ipodState.screen = 'nowplaying';
+        startIpodTrackTimer();
+        renderIpodScreen();
+      }
+    },
+    {
+      id: 'snake',
+      label: isRu ? 'Змейка' : 'Snake',
+      preview: 'snake',
+      action: () => {
+        ipodState.screen = 'snake';
+        initSnakeGame();
+        renderIpodScreen();
+      }
+    },
+    {
+      id: 'about',
+      label: isRu ? 'Об iPod' : 'About',
+      preview: 'about',
+      action: () => {
+        ipodState.screen = 'about';
+        renderIpodScreen();
+      }
+    }
+  ];
+}
+
+function formatIpodTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = Math.floor(sec % 60);
+  return m + ':' + (s < 10 ? '0' : '') + s;
+}
+
+function startIpodTrackTimer() {
+  if (ipodState.timer) clearInterval(ipodState.timer);
+  ipodState.timer = setInterval(() => {
+    if (!ipodState.playing || currentTab !== 'about') return;
+    const track = IPOD_TRACKS[ipodState.trackIndex];
+    ipodState.elapsed += 1;
+    if (ipodState.elapsed >= track.duration) {
+      ipodState.trackIndex = (ipodState.trackIndex + 1) % IPOD_TRACKS.length;
+      ipodState.elapsed = 0;
+    }
+    if (ipodState.screen === 'nowplaying') {
+      const fill = document.getElementById('ipod-progress-fill');
+      const curEl = document.getElementById('ipod-time-cur');
+      const durEl = document.getElementById('ipod-time-dur');
+      const tNow = IPOD_TRACKS[ipodState.trackIndex];
+      if (fill) fill.style.width = ((ipodState.elapsed / tNow.duration) * 100).toFixed(1) + '%';
+      if (curEl) curEl.textContent = formatIpodTime(ipodState.elapsed);
+      if (durEl) durEl.textContent = formatIpodTime(tNow.duration);
+    }
+  }, 1000);
+}
+
+function ipodBackToMenu() {
+  stopSnakeLoop();
+  if (ipodState.screen !== 'menu') {
+    ipodState.screen = 'menu';
+    renderIpodScreen();
+    return;
+  }
+  if (ipodState.menuStack.length > 1) {
+    ipodState.menuStack.pop();
+    ipodState.selectedIndex = 0;
+    renderIpodScreen();
+  }
+}
+
+function ipodWheelPress(dir) {
+  if (ipodState.screen === 'snake') {
+    const s = ipodState.snake;
+    if (dir === 'select') {
+      if (s.gameOver || !s.running) {
+        initSnakeGame();
+        renderIpodScreen();
+      } else {
+        s.running = false;
+        stopSnakeLoop();
+        renderSnakeCanvas();
+      }
+      return;
+    }
+    if (dir === 'up' && s.dir.y !== 1) s.nextDir = { x: 0, y: -1 };
+    if (dir === 'down' && s.dir.y !== -1) s.nextDir = { x: 0, y: 1 };
+    if (dir === 'left' && s.dir.x !== 1) s.nextDir = { x: -1, y: 0 };
+    if (dir === 'right' && s.dir.x !== -1) s.nextDir = { x: 1, y: 0 };
+    return;
+  }
+
+  if (ipodState.screen === 'nowplaying') {
+    if (dir === 'up') {
+      ipodBackToMenu();
+    } else if (dir === 'down' || dir === 'select') {
+      ipodState.playing = !ipodState.playing;
+      renderIpodScreen();
+    } else if (dir === 'left') {
+      ipodState.trackIndex = (ipodState.trackIndex - 1 + IPOD_TRACKS.length) % IPOD_TRACKS.length;
+      ipodState.elapsed = 0;
+      renderIpodScreen();
+    } else if (dir === 'right') {
+      ipodState.trackIndex = (ipodState.trackIndex + 1) % IPOD_TRACKS.length;
+      ipodState.elapsed = 0;
+      renderIpodScreen();
+    }
+    return;
+  }
+
+  if (ipodState.screen === 'about') {
+    if (dir === 'up' || dir === 'left' || dir === 'select') {
+      ipodBackToMenu();
+    }
+    return;
+  }
+
+  // Menu navigation
+  const currMenu = ipodState.menuStack[ipodState.menuStack.length - 1];
+  const items = getIpodMenuItems(currMenu);
+  if (dir === 'up') {
+    if (ipodState.menuStack.length > 1 && ipodState.selectedIndex === 0) {
+      ipodBackToMenu();
+    } else {
+      ipodState.selectedIndex = (ipodState.selectedIndex - 1 + items.length) % items.length;
+      renderIpodScreen();
+    }
+  } else if (dir === 'down') {
+    ipodState.selectedIndex = (ipodState.selectedIndex + 1) % items.length;
+    renderIpodScreen();
+  } else if (dir === 'left') {
+    ipodBackToMenu();
+  } else if (dir === 'right' || dir === 'select') {
+    const chosen = items[ipodState.selectedIndex];
+    if (chosen && chosen.action) chosen.action();
+  }
+}
+
+function stopSnakeLoop() {
+  if (ipodState.snake.loop) {
+    clearInterval(ipodState.snake.loop);
+    ipodState.snake.loop = null;
+  }
+}
+
+function spawnSnakeFood(body) {
+  let pos;
+  do {
+    pos = {
+      x: Math.floor(Math.random() * 18),
+      y: Math.floor(Math.random() * 11)
+    };
+  } while (body.some(seg => seg.x === pos.x && seg.y === pos.y));
+  return pos;
+}
+
+function initSnakeGame() {
+  stopSnakeLoop();
+  const s = ipodState.snake;
+  s.running = true;
+  s.gameOver = false;
+  s.score = 0;
+  s.dir = { x: 1, y: 0 };
+  s.nextDir = { x: 1, y: 0 };
+  s.body = [{ x: 6, y: 5 }, { x: 5, y: 5 }, { x: 4, y: 5 }];
+  s.food = spawnSnakeFood(s.body);
+  s.loop = setInterval(stepSnakeGame, 145);
+}
+
+function stepSnakeGame() {
+  const s = ipodState.snake;
+  if (!s.running || s.gameOver || ipodState.screen !== 'snake' || currentTab !== 'about') {
+    return;
+  }
+  s.dir = s.nextDir;
+  const head = { x: s.body[0].x + s.dir.x, y: s.body[0].y + s.dir.y };
+  if (
+    head.x < 0 || head.x >= 18 ||
+    head.y < 0 || head.y >= 11 ||
+    s.body.some(seg => seg.x === head.x && seg.y === head.y)
+  ) {
+    s.gameOver = true;
+    s.running = false;
+    stopSnakeLoop();
+    if (s.score > s.highScore) s.highScore = s.score;
+    renderSnakeCanvas();
+    return;
+  }
+  s.body.unshift(head);
+  if (head.x === s.food.x && head.y === s.food.y) {
+    s.score += 10;
+    if (s.score > s.highScore) s.highScore = s.score;
+    s.food = spawnSnakeFood(s.body);
+  } else {
+    s.body.pop();
+  }
+  const scoreEl = document.getElementById('ipod-snake-score');
+  if (scoreEl) scoreEl.textContent = String(s.score);
+  renderSnakeCanvas();
+}
+
+function renderSnakeCanvas() {
+  const canvas = document.getElementById('ipod-snake-canvas');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  const cell = 12;
+  const cols = 18;
+  const rows = 11;
+  ctx.fillStyle = '#F3F4F6';
+  ctx.fillRect(0, 0, cols * cell, rows * cell);
+
+  // Subtle LCD grid
+  ctx.strokeStyle = 'rgba(0,0,0,0.04)';
+  ctx.lineWidth = 1;
+  for (let x = 0; x <= cols; x++) {
+    ctx.beginPath();
+    ctx.moveTo(x * cell, 0);
+    ctx.lineTo(x * cell, rows * cell);
+    ctx.stroke();
+  }
+  for (let y = 0; y <= rows; y++) {
+    ctx.beginPath();
+    ctx.moveTo(0, y * cell);
+    ctx.lineTo(cols * cell, y * cell);
+    ctx.stroke();
+  }
+
+  const s = ipodState.snake;
+  // Food
+  ctx.fillStyle = '#2F80ED';
+  ctx.fillRect(s.food.x * cell + 2, s.food.y * cell + 2, cell - 4, cell - 4);
+
+  // Snake segments
+  s.body.forEach((seg, idx) => {
+    ctx.fillStyle = idx === 0 ? '#111111' : '#3A3A40';
+    ctx.fillRect(seg.x * cell + 1, seg.y * cell + 1, cell - 2, cell - 2);
+  });
+
+  if (s.gameOver || !s.running) {
+    ctx.fillStyle = 'rgba(255,255,255,0.85)';
+    ctx.fillRect(18, 34, cols * cell - 36, 62);
+    ctx.strokeStyle = '#9CA3AF';
+    ctx.strokeRect(18, 34, cols * cell - 36, 62);
+    ctx.fillStyle = '#111111';
+    ctx.font = 'bold 12px -apple-system, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText(
+      s.gameOver ? (currentLang === 'ru' ? 'ИГРА ОКОНЧЕНА' : 'GAME OVER') : (currentLang === 'ru' ? 'ПАУЗА' : 'PAUSED'),
+      (cols * cell) / 2,
+      58
+    );
+    ctx.font = '10px -apple-system, sans-serif';
+    ctx.fillStyle = '#4B5563';
+    ctx.fillText(
+      currentLang === 'ru' ? 'Центр — заново · Esc — меню' : 'Center — retry · Esc — menu',
+      (cols * cell) / 2,
+      78
+    );
+  }
+}
+
+function renderIpodScreen() {
+  const screenEl = document.getElementById('ipod-screen');
+  if (!screenEl) return;
+  const isRu = currentLang === 'ru';
+  const currMenu = ipodState.menuStack[ipodState.menuStack.length - 1];
+  const headerTitle = ipodState.screen === 'snake'
+    ? (isRu ? 'Змейка' : 'Snake')
+    : ipodState.screen === 'nowplaying'
+      ? (isRu ? 'Сейчас играет' : 'Now Playing')
+      : ipodState.screen === 'about'
+        ? (isRu ? 'Об iPod' : 'About')
+        : (currMenu === 'music' ? (isRu ? 'Музыка' : 'Music') : 'iPod');
+
+  const topBar = `
+    <div class="ipod-statusbar">
+      ${ipodState.screen !== 'menu' || ipodState.menuStack.length > 1
+        ? `<button class="ipod-mini-back" onclick="ipodBackToMenu()">‹ ${escapeHtml(headerTitle)}</button>`
+        : `<span class="ipod-status-title">${escapeHtml(headerTitle)}</span>`
+      }
+      <div class="ipod-status-icons">
+        <span class="ipod-play-ind">${ipodState.playing ? '▶' : '❚❚'}</span>
+        <span class="ipod-battery"><span class="ipod-battery-fill"></span></span>
+      </div>
+    </div>
+  `;
+
+  if (ipodState.screen === 'nowplaying') {
+    const track = IPOD_TRACKS[ipodState.trackIndex];
+    const pct = Math.min(100, (ipodState.elapsed / track.duration) * 100).toFixed(1);
+    screenEl.innerHTML = `
+      ${topBar}
+      <div class="ipod-nowplaying">
+        <div class="ipod-np-count">${ipodState.trackIndex + 1} of ${IPOD_TRACKS.length}</div>
+        <div class="ipod-np-main">
+          <img class="ipod-np-cover" src="${escapeHtml(track.cover)}" alt="${escapeHtml(track.title)}">
+          <div class="ipod-np-meta">
+            <div class="ipod-np-title">${escapeHtml(track.title)}</div>
+            <div class="ipod-np-artist">${escapeHtml(track.artist)}</div>
+            <div class="ipod-np-album">${escapeHtml(track.album)}</div>
+          </div>
+        </div>
+        <div class="ipod-np-bar">
+          <div class="ipod-np-fill" id="ipod-progress-fill" style="width:${pct}%;"></div>
+        </div>
+        <div class="ipod-np-times">
+          <span id="ipod-time-cur">${formatIpodTime(ipodState.elapsed)}</span>
+          <span id="ipod-time-dur">${formatIpodTime(track.duration)}</span>
+        </div>
+      </div>
+    `;
+    return;
+  }
+
+  if (ipodState.screen === 'snake') {
+    screenEl.innerHTML = `
+      ${topBar}
+      <div class="ipod-snake-wrap">
+        <div class="ipod-snake-hud">
+          <span>${isRu ? 'Счёт' : 'Score'}: <strong id="ipod-snake-score">${ipodState.snake.score}</strong></span>
+          <span>${isRu ? 'Рекорд' : 'Best'}: <strong>${ipodState.snake.highScore}</strong></span>
+        </div>
+        <canvas id="ipod-snake-canvas" width="216" height="132"></canvas>
+      </div>
+    `;
+    renderSnakeCanvas();
+    return;
+  }
+
+  if (ipodState.screen === 'about') {
+    screenEl.innerHTML = `
+      ${topBar}
+      <div class="ipod-about-view">
+        <div class="ipod-about-name">MakRustle iPod</div>
+        <div class="ipod-about-row"><span>${isRu ? 'Треков' : 'Songs'}</span><span>${IPOD_TRACKS.length}</span></div>
+        <div class="ipod-about-row"><span>${isRu ? 'Рекорд Змейки' : 'Snake Best'}</span><span>${ipodState.snake.highScore}</span></div>
+        <div class="ipod-about-row"><span>${isRu ? 'Модель' : 'Model'}</span><span>5G Classic</span></div>
+      </div>
+    `;
+    return;
+  }
+
+  // Split-screen Classic iPod Menu
+  const items = getIpodMenuItems(currMenu);
+  const activeItem = items[ipodState.selectedIndex] || items[0];
+  const currentTrack = IPOD_TRACKS[ipodState.trackIndex];
+
+  let rightPreview = `<img src="${escapeHtml(currentTrack.cover)}" alt="Cover" class="ipod-preview-cover">`;
+  if (activeItem && activeItem.preview === 'snake') {
+    rightPreview = `
+      <div class="ipod-preview-snake">
+        <div class="ipod-preview-snake-grid"><span></span><span></span><span></span></div>
+        <div class="ipod-preview-caption">SNAKE</div>
+      </div>
+    `;
+  } else if (activeItem && activeItem.preview === 'about') {
+    rightPreview = `
+      <div class="ipod-preview-snake">
+        <img src="assets/figma/avatar.png" alt="MakRustle" style="width:52px;height:52px;border-radius:50%;object-fit:cover;">
+        <div class="ipod-preview-caption">MakRustle</div>
+      </div>
+    `;
+  }
+
+  screenEl.innerHTML = `
+    ${topBar}
+    <div class="ipod-split-menu">
+      <div class="ipod-menu-list">
+        ${items.map((it, idx) => `
+          <button class="ipod-menu-row ${idx === ipodState.selectedIndex ? 'active' : ''}" onclick="ipodState.selectedIndex=${idx};ipodWheelPress('select')">
+            <span>${escapeHtml(it.label)}</span>
+            <span class="ipod-menu-chevron">›</span>
+          </button>
+        `).join('')}
+      </div>
+      <div class="ipod-menu-preview">
+        ${rightPreview}
+      </div>
+    </div>
+  `;
+}
+
+document.addEventListener('keydown', (e) => {
+  if (currentTab !== 'about' || quickLookState.open) return;
+  const activeEl = document.activeElement;
+  const inIpod = activeEl && activeEl.id === 'ipod-device';
+  if (ipodState.screen !== 'snake' && !inIpod) return;
+
+  if (e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W') {
+    e.preventDefault();
+    ipodWheelPress('up');
+  } else if (e.key === 'ArrowDown' || e.key === 's' || e.key === 'S') {
+    e.preventDefault();
+    ipodWheelPress('down');
+  } else if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') {
+    e.preventDefault();
+    ipodWheelPress('left');
+  } else if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') {
+    e.preventDefault();
+    ipodWheelPress('right');
+  } else if (e.key === 'Enter') {
+    e.preventDefault();
+    ipodWheelPress('select');
+  } else if (e.key === 'Escape') {
+    e.preventDefault();
+    ipodBackToMenu();
+  }
 });

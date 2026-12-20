@@ -21,7 +21,7 @@ window.CASES_ITEMS = [
     group: { ru: 'Приложения (Кейсы)', en: 'Applications (Cases)' },
     icon: {
       gradient: '#0022FF',
-      image: 'cases/secon-2026/assets/flower-480.webp',
+      image: 'cases/secon-2026/assets/secon-2026-icon.jpg',
       imagePadding: '0',
       fit: 'cover'
     },

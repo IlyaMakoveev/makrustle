@@ -842,10 +842,12 @@ function switchCategory(tab) {
   const btnAbout = document.getElementById('btn-nav-about');
   const btnCases = document.getElementById('btn-nav-cases');
   const btnContacts = document.getElementById('btn-nav-contacts');
+  const finderBody = document.getElementById('finder-body');
 
   if (btnAbout) btnAbout.classList.toggle('active', tab === 'about');
   if (btnCases) btnCases.classList.toggle('active', tab === 'cases');
   if (btnContacts) btnContacts.classList.toggle('active', tab === 'contacts');
+  if (finderBody) finderBody.setAttribute('data-tab', tab);
 
   if (window.history && window.history.replaceState) {
     window.history.replaceState(null, '', '#' + tab);

@@ -973,9 +973,9 @@ html, body {
    ============================================================ */
 @media (max-width: 767px) {
   .finder-wrapper {
-    padding: 4px 5px 4px 5px;
+    padding: 4px 5px 2px 5px;
     width: 100%;
-    max-width: 412px;
+    max-width: 100%;
   }
 
   .finder-window {
@@ -1016,10 +1016,10 @@ html, body {
     height: 12px;
   }
 
-  /* In mobile design, finder-body stacks the sidebar on top */
+  /* In mobile design, finder-body stacks the compact nav on top and gives remaining height to content */
   .finder-body {
     flex-direction: column;
-    overflow-y: auto;
+    overflow: hidden;
   }
 
   .finder-sidebar {
@@ -1027,11 +1027,19 @@ html, body {
     min-width: 0;
     max-width: none;
     border-right: none;
+    overflow: visible;
+    flex-shrink: 0;
+  }
+
+  /* Hide bulky bio card when browsing Cases or Contacts on mobile */
+  .finder-body[data-tab="cases"] .profile-card,
+  .finder-body[data-tab="contacts"] .profile-card {
+    display: none;
   }
 
   .profile-card {
-    height: 210px;
-    padding: 14px 14px 0 14px;
+    height: auto;
+    padding: 12px 14px 10px 14px;
     justify-content: flex-start;
   }
 
@@ -1056,14 +1064,15 @@ html, body {
     margin-top: 4px;
   }
 
-  /* Empty middle container from mobile Figma (210px border block) */
+  /* Content area fills remaining mobile height with its own internal scroll */
   .finder-content {
     display: flex;
-    min-height: 210px;
+    flex: 1;
+    min-height: 0;
     border-top: 1px solid #2E2E2E;
-    border-bottom: 1px solid #2E2E2E;
     padding: 14px;
     background: #111111;
+    overflow-y: auto;
   }
 
   .content-project-banner {
@@ -1071,18 +1080,36 @@ html, body {
     max-width: 330px;
   }
 
+  /* Compact horizontal segmented tab bar on mobile */
   .sidebar-nav {
-    border-top: none;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+    padding: 6px 8px;
+    background: #1B1B1E;
+    border-top: 1px solid #2A2A2E;
   }
 
   .nav-btn {
-    height: 44px;
-    padding: 0 14px;
+    height: 34px;
+    padding: 0 6px;
+    justify-content: center;
+    border-radius: 8px;
+    border-bottom: none;
+    gap: 5px;
+  }
+
+  .nav-btn-label {
+    font-size: 12px;
+  }
+
+  .nav-btn-arrow {
+    display: none;
   }
 
   .bottom-bar {
-    max-width: 412px;
-    padding: 5px 10px 10px 10px;
+    max-width: 100%;
+    padding: 5px 8px 8px 8px;
   }
 
   .bottom-controls-row {
@@ -2172,32 +2199,39 @@ html, body {
 @media (max-width: 767px) {
   .finder-content.finder-content--cases {
     padding: 0;
-    min-height: 430px;
-    overflow: visible;
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
   }
 
   .f-toolbar {
     height: auto;
-    flex-wrap: wrap;
-    padding: 8px 10px;
+    min-height: 42px;
+    flex-wrap: nowrap;
+    padding: 6px 10px;
+    gap: 8px;
+  }
+
+  .f-toolbar-left {
+    flex: 1;
+    min-width: 0;
     gap: 8px;
   }
 
   .f-toolbar-right {
-    width: 100%;
-    flex-wrap: wrap;
-    justify-content: flex-start;
+    width: auto;
+    flex-wrap: nowrap;
+    justify-content: flex-end;
     gap: 6px;
   }
 
   .f-search-wrap {
-    flex: 1 1 120px;
-    min-width: 110px;
+    display: none;
   }
 
-  .f-search-input,
-  .f-search-input:focus {
-    width: 100%;
+  .f-case-iframe {
+    min-height: 0;
+    height: 100%;
   }
 
   .f-stage {

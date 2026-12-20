@@ -931,6 +931,7 @@ document.addEventListener('keydown', (e) => {
 
   if (e.key === 'Escape') {
     closeAboutModal();
+    closeSysInfoModal();
   }
 });
 
@@ -961,6 +962,24 @@ function openAboutModal() {
 }
 function closeAboutModal() {
   document.getElementById('about-modal').classList.remove('open');
+}
+function openSysInfoModal() {
+  closeAllMenus();
+  const isRu = currentLang === 'ru';
+  const kChip = document.getElementById('si-k-chip');
+  const kMem = document.getElementById('si-k-mem');
+  const kDisk = document.getElementById('si-k-disk');
+  const kSn = document.getElementById('si-k-sn');
+  const btn = document.getElementById('si-btn-more');
+  if (kChip) kChip.textContent = isRu ? 'Чип' : 'Chip';
+  if (kMem) kMem.textContent = isRu ? 'Память' : 'Memory';
+  if (kDisk) kDisk.textContent = isRu ? 'Загрузочный диск' : 'Startup disk';
+  if (kSn) kSn.textContent = isRu ? 'Серийный номер' : 'Serial number';
+  if (btn) btn.textContent = isRu ? 'Закрыть' : 'Close';
+  document.getElementById('sysinfo-modal').classList.add('open');
+}
+function closeSysInfoModal() {
+  document.getElementById('sysinfo-modal').classList.remove('open');
 }
 
 function triggerSleep() {

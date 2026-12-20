@@ -7,7 +7,30 @@
 
 window.CASES_ITEMS = [
   /* ----------------------------------------------------------
-     1. CASE: SECON’2025 (macOS App Icon -> standalone case site)
+     1. CASE: SECON’2026 (macOS App Icon -> standalone case site)
+     ---------------------------------------------------------- */
+  {
+    id: 'secon-2026',
+    type: 'case',
+    title: { ru: 'SECON’2026', en: 'SECON’2026' },
+    subtitle: {
+      ru: 'Оптимизация и оптимизм · Айдентика конференции · 2026',
+      en: 'Optimization and Optimism · Conference Identity · 2026'
+    },
+    year: '2026',
+    group: { ru: 'Приложения (Кейсы)', en: 'Applications (Cases)' },
+    icon: {
+      gradient: '#0022FF',
+      image: 'cases/secon-2026/assets/flower-480.webp',
+      imagePadding: '0',
+      fit: 'cover'
+    },
+    externalUrl: 'cases/secon-2026/',
+    externalLabel: { ru: 'Открыть интерактивный кейс ↗', en: 'Open interactive case ↗' }
+  },
+
+  /* ----------------------------------------------------------
+     2. CASE: SECON’2025 (macOS App Icon -> standalone case site)
      ---------------------------------------------------------- */
   {
     id: 'secon-2025',

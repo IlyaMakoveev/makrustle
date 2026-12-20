@@ -818,7 +818,7 @@ function renderSidebarContacts() {
         </span>
         <span class="contact-arrow">↗</span>
       </a>
-      <a href="https://t.me/makrustle" target="_blank" class="contact-card" onclick="openCV(event)">
+      <a href="https://hirehi.ru/resume/XGmM56Oe4i" target="_blank" class="contact-card" onclick="openCV(event)">
         <span class="contact-icon">
           <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
             <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
@@ -1023,7 +1023,7 @@ function copyProfileUrl() {
 
 function openCV(e) {
   if (e) e.preventDefault();
-  window.open('https://t.me/makrustle', '_blank');
+  window.open('https://hirehi.ru/resume/XGmM56Oe4i', '_blank');
 }
 
 function openCurrentSelectedItem() {

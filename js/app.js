@@ -779,20 +779,6 @@ function renderSidebarContacts() {
         </span>
         <span class="contact-arrow">↗</span>
       </a>
-      <a href="https://instagram.com/makrustle" target="_blank" class="contact-card">
-        <span class="contact-icon">
-          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2.5" y="2.5" width="19" height="19" rx="5"/>
-            <circle cx="12" cy="12" r="4"/>
-            <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/>
-          </svg>
-        </span>
-        <span class="contact-info">
-          <span class="contact-label">Instagram</span>
-          <span class="contact-value">@makrustle</span>
-        </span>
-        <span class="contact-arrow">↗</span>
-      </a>
       <a href="https://vk.com/ilya_makoveev" target="_blank" class="contact-card">
         <span class="contact-icon">
           <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
@@ -805,7 +791,7 @@ function renderSidebarContacts() {
         </span>
         <span class="contact-arrow">↗</span>
       </a>
-      <a href="mailto:hello@makrustle.ru" class="contact-card">
+      <a href="mailto:ilya@makoveev.info" class="contact-card">
         <span class="contact-icon">
           <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
             <rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/>
@@ -814,7 +800,7 @@ function renderSidebarContacts() {
         </span>
         <span class="contact-info">
           <span class="contact-label">Email</span>
-          <span class="contact-value">hello@makrustle.ru</span>
+          <span class="contact-value">ilya@makoveev.info</span>
         </span>
         <span class="contact-arrow">↗</span>
       </a>

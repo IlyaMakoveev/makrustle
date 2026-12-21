@@ -48,7 +48,7 @@ window.CASES_ITEMS = [
       imagePadding: '0',
       fit: 'cover'
     },
-    externalUrl: 'cases/secon-2025/?v=20261221q',
+    externalUrl: 'cases/secon-2025/?v=20261221w',
     externalLabel: { ru: 'Открыть интерактивный кейс ↗', en: 'Open interactive case ↗' }
   },
 

@@ -67,7 +67,7 @@ window.CASES_ITEMS = [
         id: 'logo-igolki-led',
         type: 'image',
         name: 'igolki-logo-led.png',
-        src: 'логотипичное/igolki-logo-led.png',
+        src: 'логотипичное/igolki-logo-led.png?v=20261221y',
         meta: 'PNG · 76 KB',
         caption: {
           ru: 'Логотип igolki LED',
@@ -78,7 +78,7 @@ window.CASES_ITEMS = [
         id: 'logo-gingerbread',
         type: 'image',
         name: 'makrustle-logo-gingerbread.png',
-        src: 'логотипичное/makrustle-logo-gingerbread.png',
+        src: 'логотипичное/makrustle-logo-gingerbread.png?v=20261221y',
         meta: 'PNG · 3D',
         caption: {
           ru: 'Новогодний логотип — пряник',
@@ -89,7 +89,7 @@ window.CASES_ITEMS = [
         id: 'logo-wreath',
         type: 'image',
         name: 'makrustle-logo-wreath.png',
-        src: 'логотипичное/makrustle-logo-wreath.png',
+        src: 'логотипичное/makrustle-logo-wreath.png?v=20261221y',
         meta: 'PNG · 3D',
         caption: {
           ru: 'Новогодний логотип — еловый венок',
@@ -100,7 +100,7 @@ window.CASES_ITEMS = [
         id: 'logo-sweater',
         type: 'image',
         name: 'makrustle-logo-sweater.png',
-        src: 'логотипичное/makrustle-logo-sweater.png',
+        src: 'логотипичное/makrustle-logo-sweater.png?v=20261221y',
         meta: 'PNG · 3D',
         caption: {
           ru: 'Новогодний логотип — вязаный свитер',
@@ -111,7 +111,7 @@ window.CASES_ITEMS = [
         id: 'logo-carabiner',
         type: 'image',
         name: 'makrustle-logo-carabiner.png',
-        src: 'логотипичное/makrustle-logo-carabiner.png',
+        src: 'логотипичное/makrustle-logo-carabiner.png?v=20261221y',
         meta: 'PNG · 3D',
         caption: {
           ru: 'Металлический логотип — карабин',

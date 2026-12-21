@@ -8,8 +8,8 @@
 const PORTFOLIO_DATA = {
   ru: {
     name: "Маковеев Илья",
-    role: "Графический дизайнер",
-    bio: "Создаю понятные визуальные коммуникации для бизнеса, событий и целевой аудитории — не только эстетичные, но и решающие задачи заказчика. Использую AI-инструменты для автоматизации и ускорения дизайн-процессов. Есть опыт в UI/UX, веб-, моушен-дизайне, айдентике.",
+    role: "Digital Designer",
+    bio: "Графический и digital-дизайнер на стыке визуальных коммуникаций, UI/UX и AI-технологий. Создаю айдентику, дизайн-системы и интерфейсы от концепции до реализации, используя Generative AI, AI-агентов, Figma и MCP-интеграции для ускорения продакшена.",
     navAbout: "Обо мне",
     navCases: "Кейсы",
     navContacts: "Контакты",
@@ -62,8 +62,8 @@ const PORTFOLIO_DATA = {
   },
   en: {
     name: "Ilya Makoveev",
-    role: "Graphic Designer",
-    bio: "I create clear visual communications for business, events, and target audiences — aesthetic and effective. Leveraging AI tools for workflow automation. Background in UI/UX, web, motion design, and brand identity.",
+    role: "Digital Designer",
+    bio: "Graphic & digital designer working at the intersection of visual communications, UI/UX, and AI technologies. I build brand identity, design systems, and interfaces from concept to launch using Generative AI, AI agents, Figma, and MCP integrations.",
     navAbout: "About me",
     navCases: "Cases",
     navContacts: "Contacts",

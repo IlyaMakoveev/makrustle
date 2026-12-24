@@ -1,0 +1,1078 @@
+{
+  "branding": [
+    {
+      "file": "assets/branding/btn-logo.svg",
+      "source": "assets/figma/btn-logo.svg",
+      "bytes": 1058
+    },
+    {
+      "file": "assets/branding/avatar.png",
+      "source": "assets/figma/avatar.png",
+      "bytes": 121847,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/branding/makrustle-logo-vector.svg",
+      "source": "логотипичное/makrustle-logo-vector.svg",
+      "bytes": 4193
+    },
+    {
+      "file": "assets/branding/makrustle-logo-699-39.png",
+      "source": "логотипичное/makrustle-logo-699-39.png",
+      "bytes": 64765,
+      "width": 2000,
+      "height": 2000,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/branding/makrustle-logo-raw-1.png",
+      "source": "логотипичное/makrustle-logo-raw-1.png",
+      "bytes": 53486,
+      "width": 2000,
+      "height": 2000,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/branding/makrustle-logo-raw-2.png",
+      "source": "логотипичное/makrustle-logo-raw-2.png",
+      "bytes": 25228,
+      "width": 500,
+      "height": 500,
+      "mode": "RGBA"
+    }
+  ],
+  "project-01": [
+    {
+      "file": "assets/project-01/secon-2026-icon.jpg",
+      "source": "cases/secon-2026/assets/secon-2026-icon.jpg",
+      "bytes": 1266560,
+      "width": 2000,
+      "height": 2000,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/posterF.webp",
+      "source": "cases/secon-2026/assets/posterF.webp",
+      "bytes": 357822,
+      "width": 1250,
+      "height": 1773,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/city2.webp",
+      "source": "cases/secon-2026/assets/city2.webp",
+      "bytes": 314788,
+      "width": 1100,
+      "height": 1650,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/bill.webp",
+      "source": "cases/secon-2026/assets/bill.webp",
+      "bytes": 139374,
+      "width": 2100,
+      "height": 1050,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/bill2.webp",
+      "source": "cases/secon-2026/assets/bill2.webp",
+      "bytes": 213912,
+      "width": 2100,
+      "height": 1050,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/panel.webp",
+      "source": "cases/secon-2026/assets/panel.webp",
+      "bytes": 143046,
+      "width": 2100,
+      "height": 1050,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/flower-1600.webp",
+      "source": "cases/secon-2026/assets/flower-1600.webp",
+      "bytes": 385074,
+      "width": 1600,
+      "height": 2318,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-01/orchid.webp",
+      "source": "cases/secon-2026/assets/orchid.webp",
+      "bytes": 280386,
+      "width": 1330,
+      "height": 1922,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-01/glass-daisy.webp",
+      "source": "cases/secon-2026/assets/glass-daisy.webp",
+      "bytes": 176608,
+      "width": 736,
+      "height": 1096,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-01/horse1.webp",
+      "source": "cases/secon-2026/assets/horse1.webp",
+      "bytes": 257566,
+      "width": 1420,
+      "height": 1420,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-01/silver-orb2.webp",
+      "source": "cases/secon-2026/assets/silver-orb2.webp",
+      "bytes": 83264,
+      "width": 1100,
+      "height": 1100,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-01/entry.webp",
+      "source": "cases/secon-2026/assets/entry.webp",
+      "bytes": 130532,
+      "width": 1349,
+      "height": 1908,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/hall.webp",
+      "source": "cases/secon-2026/assets/hall.webp",
+      "bytes": 290800,
+      "width": 1760,
+      "height": 2489,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/camp.webp",
+      "source": "cases/secon-2026/assets/camp.webp",
+      "bytes": 251156,
+      "width": 1100,
+      "height": 1558,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/coffee.webp",
+      "source": "cases/secon-2026/assets/coffee.webp",
+      "bytes": 328210,
+      "width": 1350,
+      "height": 1916,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/tea.webp",
+      "source": "cases/secon-2026/assets/tea.webp",
+      "bytes": 398658,
+      "width": 1350,
+      "height": 1916,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/mapfull.webp",
+      "source": "cases/secon-2026/assets/mapfull.webp",
+      "bytes": 366226,
+      "width": 2200,
+      "height": 1559,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/stickers.webp",
+      "source": "cases/secon-2026/assets/stickers.webp",
+      "bytes": 524140,
+      "width": 1500,
+      "height": 2129,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/cube.webp",
+      "source": "cases/secon-2026/assets/cube.webp",
+      "bytes": 35002,
+      "width": 1150,
+      "height": 1150,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/invit.webp",
+      "source": "cases/secon-2026/assets/invit.webp",
+      "bytes": 129002,
+      "width": 1800,
+      "height": 601,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/pr.webp",
+      "source": "cases/secon-2026/assets/pr.webp",
+      "bytes": 202792,
+      "width": 1200,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/componentA.webp",
+      "source": "cases/secon-2026/assets/componentA.webp",
+      "bytes": 48492,
+      "width": 1150,
+      "height": 495,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/componentB.webp",
+      "source": "cases/secon-2026/assets/componentB.webp",
+      "bytes": 33594,
+      "width": 1150,
+      "height": 350,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/componentC.webp",
+      "source": "cases/secon-2026/assets/componentC.webp",
+      "bytes": 21898,
+      "width": 1150,
+      "height": 200,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/side1.webp",
+      "source": "cases/secon-2026/assets/side1.webp",
+      "bytes": 204374,
+      "width": 1600,
+      "height": 3948,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/side2.webp",
+      "source": "cases/secon-2026/assets/side2.webp",
+      "bytes": 501362,
+      "width": 1600,
+      "height": 3948,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/side3.webp",
+      "source": "cases/secon-2026/assets/side3.webp",
+      "bytes": 538588,
+      "width": 1600,
+      "height": 3948,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/side4.webp",
+      "source": "cases/secon-2026/assets/side4.webp",
+      "bytes": 428252,
+      "width": 1600,
+      "height": 3948,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/second1.webp",
+      "source": "cases/secon-2026/assets/second1.webp",
+      "bytes": 439088,
+      "width": 1600,
+      "height": 3950,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/second2.webp",
+      "source": "cases/secon-2026/assets/second2.webp",
+      "bytes": 425044,
+      "width": 1600,
+      "height": 3950,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/volunteerFilled.webp",
+      "source": "cases/secon-2026/assets/volunteerFilled.webp",
+      "bytes": 51260,
+      "width": 1000,
+      "height": 1410,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/b1.webp",
+      "source": "cases/secon-2026/assets/b1.webp",
+      "bytes": 133486,
+      "width": 1000,
+      "height": 1419,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/b2.webp",
+      "source": "cases/secon-2026/assets/b2.webp",
+      "bytes": 102490,
+      "width": 1000,
+      "height": 1419,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/design.webp",
+      "source": "cases/secon-2026/assets/design.webp",
+      "bytes": 98208,
+      "width": 1500,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/collab.webp",
+      "source": "cases/secon-2026/assets/collab.webp",
+      "bytes": 60744,
+      "width": 1500,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/games.webp",
+      "source": "cases/secon-2026/assets/games.webp",
+      "bytes": 154602,
+      "width": 1500,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/talk.webp",
+      "source": "cases/secon-2026/assets/talk.webp",
+      "bytes": 116152,
+      "width": 1500,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/qa.webp",
+      "source": "cases/secon-2026/assets/qa.webp",
+      "bytes": 149774,
+      "width": 1500,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/ill1.webp",
+      "source": "cases/secon-2026/assets/ill1.webp",
+      "bytes": 403152,
+      "width": 1500,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/ill2.webp",
+      "source": "cases/secon-2026/assets/ill2.webp",
+      "bytes": 265254,
+      "width": 1500,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/ill3.webp",
+      "source": "cases/secon-2026/assets/ill3.webp",
+      "bytes": 418366,
+      "width": 1500,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/ill5.webp",
+      "source": "cases/secon-2026/assets/ill5.webp",
+      "bytes": 366448,
+      "width": 1500,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/ill6.webp",
+      "source": "cases/secon-2026/assets/ill6.webp",
+      "bytes": 331526,
+      "width": 1500,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/ill8.webp",
+      "source": "cases/secon-2026/assets/ill8.webp",
+      "bytes": 368794,
+      "width": 1500,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/ill9.webp",
+      "source": "cases/secon-2026/assets/ill9.webp",
+      "bytes": 505978,
+      "width": 1500,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/ill10.webp",
+      "source": "cases/secon-2026/assets/ill10.webp",
+      "bytes": 260042,
+      "width": 1500,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/ill12.webp",
+      "source": "cases/secon-2026/assets/ill12.webp",
+      "bytes": 355852,
+      "width": 1500,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/silver-emo1.webp",
+      "source": "cases/secon-2026/assets/silver-emo1.webp",
+      "bytes": 16486,
+      "width": 500,
+      "height": 500,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-01/silver-emo2.webp",
+      "source": "cases/secon-2026/assets/silver-emo2.webp",
+      "bytes": 18834,
+      "width": 500,
+      "height": 500,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-01/silver-emo3.webp",
+      "source": "cases/secon-2026/assets/silver-emo3.webp",
+      "bytes": 20706,
+      "width": 500,
+      "height": 500,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-01/silver-emo4.webp",
+      "source": "cases/secon-2026/assets/silver-emo4.webp",
+      "bytes": 12832,
+      "width": 500,
+      "height": 500,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-01/silver-emo7.webp",
+      "source": "cases/secon-2026/assets/silver-emo7.webp",
+      "bytes": 25690,
+      "width": 500,
+      "height": 500,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-01/silver-emo8.webp",
+      "source": "cases/secon-2026/assets/silver-emo8.webp",
+      "bytes": 18986,
+      "width": 500,
+      "height": 500,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-01/participants.webp",
+      "source": "cases/secon-2026/assets/participants.webp",
+      "bytes": 67358,
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/geography.webp",
+      "source": "cases/secon-2026/assets/geography.webp",
+      "bytes": 261116,
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-01/glass-map.webp",
+      "source": "cases/secon-2026/assets/glass-map.webp",
+      "bytes": 267576,
+      "width": 1720,
+      "height": 1290,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-01/still-parcel.webp",
+      "source": "cases/secon-2026/assets/still-parcel.webp",
+      "bytes": 163668,
+      "width": 1100,
+      "height": 1100,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-01/still-vip.webp",
+      "source": "cases/secon-2026/assets/still-vip.webp",
+      "bytes": 62736,
+      "width": 1100,
+      "height": 1100,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-01/still-cup.webp",
+      "source": "cases/secon-2026/assets/still-cup.webp",
+      "bytes": 123126,
+      "width": 1100,
+      "height": 1100,
+      "mode": "RGBA"
+    }
+  ],
+  "project-02": [
+    {
+      "file": "assets/project-02/mark-480.webp",
+      "source": "cases/secon-2025/art/mark-480.webp",
+      "bytes": 27110,
+      "width": 480,
+      "height": 480,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/mark-1440.webp",
+      "source": "cases/secon-2025/art/mark-1440.webp",
+      "bytes": 129616,
+      "width": 1440,
+      "height": 1440,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/bird-1440.webp",
+      "source": "cases/secon-2025/art/bird-1440.webp",
+      "bytes": 93364,
+      "width": 1440,
+      "height": 1440,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/pony-1440.webp",
+      "source": "cases/secon-2025/art/pony-1440.webp",
+      "bytes": 75718,
+      "width": 1440,
+      "height": 1440,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/code-1440.webp",
+      "source": "cases/secon-2025/art/code-1440.webp",
+      "bytes": 56100,
+      "width": 1440,
+      "height": 1440,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/heart-1440.webp",
+      "source": "cases/secon-2025/art/heart-1440.webp",
+      "bytes": 91530,
+      "width": 1440,
+      "height": 1440,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/mic-1440.webp",
+      "source": "cases/secon-2025/art/mic-1440.webp",
+      "bytes": 97038,
+      "width": 1440,
+      "height": 1440,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/horn-1440.webp",
+      "source": "cases/secon-2025/art/horn-1440.webp",
+      "bytes": 64976,
+      "width": 1440,
+      "height": 1440,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/cut-mark-1680.webp",
+      "source": "cases/secon-2025/art/cut-mark-1680.webp",
+      "bytes": 238318,
+      "width": 1680,
+      "height": 1680,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-02/cut-bird-1680.webp",
+      "source": "cases/secon-2025/art/cut-bird-1680.webp",
+      "bytes": 239498,
+      "width": 1680,
+      "height": 1680,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-02/cut-pony-1680.webp",
+      "source": "cases/secon-2025/art/cut-pony-1680.webp",
+      "bytes": 209474,
+      "width": 1680,
+      "height": 1680,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-02/cut-code-760.webp",
+      "source": "cases/secon-2025/art/cut-code-760.webp",
+      "bytes": 50562,
+      "width": 760,
+      "height": 760,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-02/cut-heart-760.webp",
+      "source": "cases/secon-2025/art/cut-heart-760.webp",
+      "bytes": 62418,
+      "width": 760,
+      "height": 760,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-02/cut-horn-760.webp",
+      "source": "cases/secon-2025/art/cut-horn-760.webp",
+      "bytes": 61320,
+      "width": 760,
+      "height": 760,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-02/cut-mic-760.webp",
+      "source": "cases/secon-2025/art/cut-mic-760.webp",
+      "bytes": 71200,
+      "width": 760,
+      "height": 760,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-02/bill-3000.webp",
+      "source": "cases/secon-2025/art/bill-3000.webp",
+      "bytes": 387040,
+      "width": 3000,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/date-3000.webp",
+      "source": "cases/secon-2025/art/date-3000.webp",
+      "bytes": 325352,
+      "width": 3000,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/type-3000.webp",
+      "source": "cases/secon-2025/art/type-3000.webp",
+      "bytes": 279714,
+      "width": 3000,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/led-opening.webp",
+      "source": "cases/secon-2025/art/led-opening.webp",
+      "bytes": 153278,
+      "width": 2162,
+      "height": 1080,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/led-plan.webp",
+      "source": "cases/secon-2025/art/led-plan.webp",
+      "bytes": 219596,
+      "width": 2162,
+      "height": 1080,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/led-quest.webp",
+      "source": "cases/secon-2025/art/led-quest.webp",
+      "bytes": 148494,
+      "width": 2162,
+      "height": 1080,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/book-cover.webp",
+      "source": "cases/secon-2025/art/book-cover.webp",
+      "bytes": 205030,
+      "width": 1344,
+      "height": 1871,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/book-plan.webp",
+      "source": "cases/secon-2025/art/book-plan.webp",
+      "bytes": 248420,
+      "width": 1344,
+      "height": 1871,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/book-quest.webp",
+      "source": "cases/secon-2025/art/book-quest.webp",
+      "bytes": 100480,
+      "width": 1344,
+      "height": 1871,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/scarf-1900.webp",
+      "source": "cases/secon-2025/art/scarf-1900.webp",
+      "bytes": 593062,
+      "width": 1900,
+      "height": 1900,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/secon-map.webp",
+      "source": "cases/secon-2025/art/secon-map.webp",
+      "bytes": 739264,
+      "width": 3412,
+      "height": 1919,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-02/surface-poster-sign-1800.webp",
+      "source": "cases/secon-2025/art/surface-poster-sign-1800.webp",
+      "bytes": 147462,
+      "width": 1272,
+      "height": 1800,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/surface-poster-theme-1800.webp",
+      "source": "cases/secon-2025/art/surface-poster-theme-1800.webp",
+      "bytes": 132592,
+      "width": 1272,
+      "height": 1800,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/surface-poster-logo-1800.webp",
+      "source": "cases/secon-2025/art/surface-poster-logo-1800.webp",
+      "bytes": 126386,
+      "width": 1272,
+      "height": 1800,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/surface-poster-sprout-1800.webp",
+      "source": "cases/secon-2025/art/surface-poster-sprout-1800.webp",
+      "bytes": 114142,
+      "width": 1272,
+      "height": 1800,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/surface-badges-1800.webp",
+      "source": "cases/secon-2025/art/surface-badges-1800.webp",
+      "bytes": 149258,
+      "width": 1800,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/surface-city-1800.webp",
+      "source": "cases/secon-2025/art/surface-city-1800.webp",
+      "bytes": 132008,
+      "width": 1200,
+      "height": 1800,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/surface-stickers-1800.webp",
+      "source": "cases/secon-2025/art/surface-stickers-1800.webp",
+      "bytes": 183070,
+      "width": 1271,
+      "height": 1800,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/4920-199-1800.webp",
+      "source": "cases/secon-2025/art/4920-199-1800.webp",
+      "bytes": 335072,
+      "width": 1800,
+      "height": 2550,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/ai-1500.webp",
+      "source": "cases/secon-2025/art/ai-1500.webp",
+      "bytes": 159250,
+      "width": 1500,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/design-1500.webp",
+      "source": "cases/secon-2025/art/design-1500.webp",
+      "bytes": 125278,
+      "width": 1500,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/gamedev-1500.webp",
+      "source": "cases/secon-2025/art/gamedev-1500.webp",
+      "bytes": 221348,
+      "width": 1500,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/ml-1500.webp",
+      "source": "cases/secon-2025/art/ml-1500.webp",
+      "bytes": 160482,
+      "width": 1500,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/merch-1500.webp",
+      "source": "cases/secon-2025/art/merch-1500.webp",
+      "bytes": 153390,
+      "width": 1500,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/program-1500.webp",
+      "source": "cases/secon-2025/art/program-1500.webp",
+      "bytes": 175284,
+      "width": 1500,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/speakers-1500.webp",
+      "source": "cases/secon-2025/art/speakers-1500.webp",
+      "bytes": 191108,
+      "width": 1500,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/tickets-1500.webp",
+      "source": "cases/secon-2025/art/tickets-1500.webp",
+      "bytes": 107436,
+      "width": 1500,
+      "height": 1500,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/project-02/symbol.svg",
+      "source": "cases/secon-2025/art/symbol.svg",
+      "bytes": 5296
+    },
+    {
+      "file": "assets/project-02/lockup.svg",
+      "source": "cases/secon-2025/art/lockup.svg",
+      "bytes": 15309
+    },
+    {
+      "file": "assets/project-02/horizontal.svg",
+      "source": "cases/secon-2025/art/horizontal.svg",
+      "bytes": 13131
+    },
+    {
+      "file": "assets/project-02/mark.json",
+      "source": "cases/secon-2025/models/mark.json",
+      "bytes": 16329
+    }
+  ],
+  "project-03": [
+    {
+      "file": "assets/project-03/igolki-logo-led.png",
+      "source": "логотипичное/igolki-logo-led.png",
+      "bytes": 77536,
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-03/makrustle-logo-carabiner.png",
+      "source": "логотипичное/makrustle-logo-carabiner.png",
+      "bytes": 481533,
+      "width": 1182,
+      "height": 1030,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-03/makrustle-logo-gingerbread.png",
+      "source": "логотипичное/makrustle-logo-gingerbread.png",
+      "bytes": 239375,
+      "width": 579,
+      "height": 468,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-03/makrustle-logo-wreath.png",
+      "source": "логотипичное/makrustle-logo-wreath.png",
+      "bytes": 221980,
+      "width": 579,
+      "height": 468,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-03/makrustle-logo-sweater.png",
+      "source": "логотипичное/makrustle-logo-sweater.png",
+      "bytes": 189525,
+      "width": 579,
+      "height": 468,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/project-03/makrustle-logo-vector.svg",
+      "source": "логотипичное/makrustle-logo-vector.svg",
+      "bytes": 4193
+    }
+  ],
+  "typography": [
+    {
+      "file": "assets/typography/ProximaNovaExCn-Bold.woff2",
+      "source": "cases/secon-2026/fonts/ProximaNovaExCn-Bold.woff2",
+      "bytes": 12032
+    },
+    {
+      "file": "assets/typography/IBMPlexSans-Bold.woff2",
+      "source": "cases/secon-2026/fonts/IBMPlexSans-Bold.woff2",
+      "bytes": 22328
+    },
+    {
+      "file": "assets/typography/IBMPlexSans-Medium.woff2",
+      "source": "cases/secon-2026/fonts/IBMPlexSans-Medium.woff2",
+      "bytes": 24280
+    },
+    {
+      "file": "assets/typography/IBMPlexSans-SemiBold.woff",
+      "source": "cases/secon-2026/fonts/IBMPlexSans-SemiBold.woff",
+      "bytes": 96008
+    },
+    {
+      "file": "assets/typography/manrope.woff2",
+      "source": "cases/secon-2025/art/manrope.woff2",
+      "bytes": 48504
+    }
+  ],
+  "textures": [
+    {
+      "file": "assets/textures/lines.svg",
+      "source": "cases/secon-2025/art/lines.svg",
+      "bytes": 3797
+    },
+    {
+      "file": "assets/textures/twill.webp",
+      "source": "cases/secon-2025/models/twill.webp",
+      "bytes": 847036,
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/textures/vinyl.webp",
+      "source": "cases/secon-2025/models/vinyl.webp",
+      "bytes": 201962,
+      "width": 2048,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/textures/shadow.webp",
+      "source": "cases/secon-2025/models/shadow.webp",
+      "bytes": 11934,
+      "width": 896,
+      "height": 896,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/textures/ink.webp",
+      "source": "cases/secon-2026/assets/ink.webp",
+      "bytes": 2990,
+      "width": 300,
+      "height": 276,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/textures/inkdeco.webp",
+      "source": "cases/secon-2026/assets/inkdeco.webp",
+      "bytes": 192,
+      "width": 228,
+      "height": 782,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/textures/rail.webp",
+      "source": "cases/secon-2026/assets/rail.webp",
+      "bytes": 170,
+      "width": 228,
+      "height": 781,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/textures/rail3.webp",
+      "source": "cases/secon-2026/assets/rail3.webp",
+      "bytes": 124,
+      "width": 228,
+      "height": 782,
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/textures/geo-edge.webp",
+      "source": "cases/secon-2026/assets/geo-edge.webp",
+      "bytes": 2134,
+      "width": 115,
+      "height": 936,
+      "mode": "RGB"
+    }
+  ],
+  "interface": [
+    {
+      "file": "assets/interface/btn-logo.svg",
+      "source": "assets/figma/btn-logo.svg",
+      "bytes": 1058
+    },
+    {
+      "file": "assets/interface/cases.svg",
+      "source": "assets/figma/cases.svg",
+      "bytes": 599
+    },
+    {
+      "file": "assets/interface/cv.svg",
+      "source": "assets/figma/cv.svg",
+      "bytes": 844
+    },
+    {
+      "file": "assets/interface/dprofile.svg",
+      "source": "assets/figma/dprofile.svg",
+      "bytes": 2990
+    },
+    {
+      "file": "assets/interface/pencil.svg",
+      "source": "assets/figma/pencil.svg",
+      "bytes": 723
+    },
+    {
+      "file": "assets/interface/tg.svg",
+      "source": "assets/figma/tg.svg",
+      "bytes": 642
+    },
+    {
+      "file": "assets/interface/user.svg",
+      "source": "assets/figma/user.svg",
+      "bytes": 592
+    },
+    {
+      "file": "assets/interface/avatar.png",
+      "source": "assets/figma/avatar.png",
+      "bytes": 121847,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/interface/main.css",
+      "source": "css/main.css",
+      "bytes": 45568
+    },
+    {
+      "file": "assets/interface/cases-data.js",
+      "source": "js/cases-data.js",
+      "bytes": 4291
+    }
+  ]
+}

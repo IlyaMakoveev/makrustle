@@ -9,7 +9,7 @@
   <meta name="color-scheme" content="dark">
 
   <link rel="icon" href="assets/figma/btn-logo.svg">
-  <link rel="stylesheet" href="css/main.css?v=20261221f">
+  <link rel="stylesheet" href="css/main.css?v=20261224g">
 </head>
 <body>
 
@@ -205,17 +205,24 @@
 
   <!-- Quick Look Modal -->
   <div class="modal-overlay ql-overlay" id="quicklook-modal" onclick="closeQuickLook()">
-    <div class="ql-window" onclick="event.stopPropagation()">
+    <div class="ql-window" role="dialog" aria-modal="true" aria-labelledby="ql-title" onclick="event.stopPropagation()">
       <div class="ql-header">
         <div class="ql-header-left">
           <button class="ql-close-btn" onclick="closeQuickLook()" title="Close (Esc)" aria-label="Close">×</button>
-          <span class="ql-title" id="ql-title">Preview</span>
+          <div class="traffic-lights ql-lights">
+            <button class="traffic-btn btn-close" onclick="closeQuickLook()"><span>×</span></button>
+          </div>
+          <span class="ql-title" id="ql-title" aria-live="polite">Preview</span>
         </div>
         <div class="ql-header-right">
           <span class="ql-counter" id="ql-counter">1 / 1</span>
-          <div class="ql-nav-group">
-            <button class="ql-nav-btn" id="ql-prev-btn" onclick="stepQuickLook(-1)" aria-label="Previous">‹</button>
-            <button class="ql-nav-btn" id="ql-next-btn" onclick="stepQuickLook(1)" aria-label="Next">›</button>
+          <div class="f-nav-pill">
+            <button class="f-nav-btn" id="ql-prev-btn" onclick="stepQuickLook(-1)" aria-label="Previous">
+              <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.5L5.5 8 10 12.5"/></svg>
+            </button>
+            <button class="f-nav-btn" id="ql-next-btn" onclick="stepQuickLook(1)" aria-label="Next">
+              <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5L10.5 8 6 12.5"/></svg>
+            </button>
           </div>
         </div>
       </div>
@@ -256,7 +263,7 @@
   <!-- Toast -->
   <div id="toast-msg"></div>
 
-  <script src="js/cases-data.js?v=20261221y"></script>
-  <script src="js/app.js?v=20261221n"></script>
+  <script src="js/cases-data.js?v=20261224h"></script>
+  <script src="js/app.js?v=20261224f"></script>
 </body>
 </html>

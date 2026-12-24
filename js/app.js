@@ -315,7 +315,7 @@ function renderItemIcon(item) {
     return renderScreenMockup(item.previewVariant);
   }
   if (item.type === 'image') {
-    return `<img class="macos-file-thumb macos-file-img" src="${escapeHtml(item.src)}" alt="${escapeHtml(item.name)}" loading="lazy">`;
+    return `<img class="macos-file-thumb macos-file-img" src="${escapeHtml(item.thumbnail || item.src)}" alt="${escapeHtml(item.name)}" loading="lazy">`;
   }
   // doc
   const ext = escapeHtml(item.ext || 'TXT');
@@ -410,16 +410,19 @@ function openCaseGalleryQuickLook(caseId, index) {
 
 function openQuickLook(items, index = 0) {
   if (!items || !items.length) return;
+  quickLookState.opener = document.activeElement;
   quickLookState.open = true;
   quickLookState.items = items;
   quickLookState.index = Math.max(0, Math.min(index, items.length - 1));
   renderQuickLook();
   document.getElementById('quicklook-modal').classList.add('open');
+  document.querySelector(items[quickLookState.index].photo ? '.ql-lights .btn-close' : '.ql-close-btn').focus({preventScroll:true});
 }
 
 function closeQuickLook() {
   quickLookState.open = false;
   document.getElementById('quicklook-modal').classList.remove('open');
+  quickLookState.opener?.focus({preventScroll:true});
 }
 
 function stepQuickLook(delta) {
@@ -441,6 +444,19 @@ function renderQuickLook() {
   const footerEl = document.getElementById('ql-footer');
 
   const label = getItemLabel(item);
+  const modal = document.getElementById('quicklook-modal');
+  modal.classList.toggle('is-photo', Boolean(item.photo));
+  if (item.photo) {
+    const ru = currentLang === 'ru';
+    for (const [control, text] of [
+      [modal.querySelector('.btn-close'), ru ? 'Закрыть (Esc)' : 'Close (Esc)'],
+      [prevBtn, ru ? 'Предыдущее фото' : 'Previous photo'],
+      [nextBtn, ru ? 'Следующее фото' : 'Next photo'],
+    ]) {
+      control.title = text;
+      control.setAttribute('aria-label', text);
+    }
+  }
   titleEl.textContent = label;
   counterEl.textContent = `${quickLookState.index + 1} / ${quickLookState.items.length}`;
   prevBtn.disabled = quickLookState.index <= 0;
@@ -622,7 +638,7 @@ function renderFinderStageHtml() {
 function renderFinderGridItem(item) {
   const fullName = getItemLabel(item);
   const displayName = item.type === 'image' || item.type === 'screen' || item.type === 'doc'
-    ? formatFinderName(fullName, 26)
+    ? item.displayName || formatFinderName(fullName, 26)
     : fullName;
   const sel = finderState.selectedId === item.id ? 'selected' : '';
   return `
@@ -897,7 +913,14 @@ document.addEventListener('click', closeAllMenus);
 
 document.addEventListener('keydown', (e) => {
   if (quickLookState.open) {
-    if (e.key === 'Escape' || e.key === ' ') {
+    if (e.key === 'Tab') {
+      const controls = [...document.querySelectorAll('.ql-window button:enabled, .ql-window a[href]')].filter(el => el.offsetWidth);
+      const edge = e.shiftKey ? controls[0] : controls.at(-1);
+      if (document.activeElement === edge || !controls.includes(document.activeElement)) {
+        e.preventDefault();
+        (e.shiftKey ? controls.at(-1) : controls[0]).focus();
+      }
+    } else if (e.key === 'Escape' || (e.key === ' ' && !e.target.closest('button'))) {
       e.preventDefault();
       closeQuickLook();
     } else if (e.key === 'ArrowLeft') {

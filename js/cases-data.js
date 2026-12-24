@@ -5,6 +5,19 @@
 
 'use strict';
 
+// Each entry can link to a local feature or directly to an external resource.
+const publications = [
+  {
+    id: 'gpt', kind: 'talk', year: '2026',
+    title: { ru: 'GPT, а нарисуй-ка…', en: 'GPT, draw me…' },
+    subtitle: { ru: 'Как подружить дизайн-процесс и нейросети', en: 'Design workflows and generative AI (in Russian)' },
+    topics: ['Design Process', 'Generative AI', 'Design Workflow', 'Public Speaking'],
+    group: { ru: 'Доклады', en: 'Talks' },
+    icon: { image: 'cases/gpt/arrow.png', fit: 'cover', imagePadding: '0' },
+    externalUrl: 'cases/gpt/'
+  }
+];
+
 window.CASES_ITEMS = [
   /* ----------------------------------------------------------
      1. CASE: SECON’2026 (macOS App Icon -> standalone case site)
@@ -52,6 +65,21 @@ window.CASES_ITEMS = [
     externalLabel: { ru: 'Открыть интерактивный кейс ↗', en: 'Open interactive case ↗' }
   },
 
+  {
+    id: 'publications', type: 'folder', tint: 'blue',
+    title: { ru: 'Выступления и публикации', en: 'Talks & Publications' },
+    subtitle: { ru: 'Доклады, статьи, GPT, нейросети', en: 'Talks, articles, GPT, AI' },
+    group: { ru: 'Папки', en: 'Folders' },
+    items: [
+      ...publications.map(entry => ({ type: 'case', ...entry })),
+      ...['update_mak_1', 'update_mak_2', 'istfil_mak_1', 'istfil_mak_2'].map(id => ({
+        id, type: 'image', photo: true, name: id + '.png', displayName: id,
+        group: { ru: 'Фотографии', en: 'Photos' },
+        src: 'assets/talks/' + id + '.png',
+        thumbnail: 'assets/talks/thumbs/' + id + '.jpg'
+      }))
+    ]
+  },
   /* ----------------------------------------------------------
      2. FOLDER: логотипичное (macOS Grey Folder)
      ---------------------------------------------------------- */

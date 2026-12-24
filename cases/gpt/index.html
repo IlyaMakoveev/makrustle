@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPT, а нарисуй-ка… Как подружить дизайн-процесс и нейросети — Илья Маковеев</title>
+<meta name="description" content="Доклад Ильи Маковеева о генеративном ИИ в дизайне. Разбор поста SECON 2026 от первых ассоциаций до послойной сборки в Figma.">
+<link rel="canonical" href="https://makrustle.ru/cases/gpt/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GPT, а нарисуй-ка…">
+<meta property="og:description" content="Как подружить дизайн-процесс и нейросети. Илья Маковеев, 2026">
+<meta property="og:url" content="https://makrustle.ru/cases/gpt/">
+<meta property="og:image" content="https://makrustle.ru/cases/gpt/cover.jpg">
+<link rel="icon" href="icon.webp">
+<link rel="stylesheet" href="talk.css">
+<script defer src="talk.js"></script>
+</head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<path id="arrow" d="M1 12H39M27 1Q30 9 40 12Q30 15 27 23" stroke="currentColor" stroke-width="2.4" fill="none"/>
+</defs></svg>
+<header>
+<div class="byline"><span>Илья Маковеев <i>/</i> Доклад 2026</span></div>
+<div class="title">
+<h1>GPT,<br>а нарисуй-ка...</h1>
+<a class="sketch" href="#teaser" aria-label="К примеру из доклада">
+<svg viewBox="0 0 406 122" fill="none" aria-hidden="true">
+<path pathLength="1" d="M6 88C55 88 168 48 170 20C173 -13 93 23 119 74C149 132 287 105 391 27"/>
+<path pathLength="1" d="M343 31Q370 33 397 22Q387 45 383 73"/>
+</svg></a>
+</div>
+<div class="intro"><p>Как подружить <span>дизайн-процесс</span> и нейросети</p>
+<a href="#slides" aria-label="Перейти к презентации"><svg class="arrow down" viewBox="0 0 42 24" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+</header>
+<main>
+<section id="teaser">
+<div class="question">
+<div class="prompt">
+<h2><span>Что вы заметили</span> <span>первым?</span></h2>
+<p>Секоня или билеты? В первой версии нейросеть поставила на стол чашку. Покажу, как я менял промпт и собирал пост для SECON по слоям.</p>
+</div>
+<img class="character" src="table.webp" alt="Секонь сидит на стуле рядом со столиком, на котором лежат билеты">
+<a href="#slides">Смотреть доклад <svg class="arrow down" viewBox="0 0 42 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+</div>
+</section>
+<section id="slides" aria-label="Презентация">
+<div id="viewer" role="region" aria-label="Просмотр презентации" tabindex="0">
+<div id="screen"><div id="canvas"><img id="slide" src="slides/1.webp" loading="lazy" alt="Титул доклада"><div id="motion"></div></div></div>
+<div id="toolbar">
+<input id="seek" type="range" min="1" max="41" value="1" aria-label="Номер слайда">
+<div class="controls"><button id="prev" aria-label="Предыдущий слайд"><svg class="arrow left" viewBox="0 0 42 24" fill="none" aria-hidden="true"><use href="#arrow"/></svg></button><output>1 / 41</output><button id="next" aria-label="Следующий слайд"><svg class="arrow " viewBox="0 0 42 24" fill="none" aria-hidden="true"><use href="#arrow"/></svg></button><button id="play" hidden>Пуск</button><button id="notesToggle" aria-expanded="false" aria-controls="notes" aria-label="Заметки спикера" title="Заметки спикера"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 4H21V17H11L6 21V17H3Z M7 9H17M7 12.5H14"/></svg><span>Заметки спикера</span></button><button id="zoom" aria-label="Увеличить слайд">+</button><button id="full" aria-label="На весь экран"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></svg></button></div>
+</div>
+<aside id="notes" aria-label="Заметки спикера" hidden><div><h2>Заметки спикера</h2><button id="closeNotes" aria-label="Закрыть заметки">×</button></div><p aria-live="polite"></p></aside>
+</div>
+</section>
+</main>
+</body></html>
